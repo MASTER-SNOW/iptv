@@ -1077,3 +1077,5 @@ http://kinowalk.hopto.org/filmscope_live
 http://kinowalk.hopto.org/equilibrium_live
 #EXTINF:-1 group-title="Фільми | RUS" tvg-language="rus" tvg-id="OnlineCinema.deca7823c507",Эквилибриум
 https://kinowalk.hopto.org/equilibrium_live
+#EXTINF:-1 group-title="Мультфільми",плюсплюс
+https://vs3076.vcdn.biz/e811aa4324960caaf48664cdc5fe79ca_megogo/live/hls/dscte/2/advtracker/1/b/700/u_sid/0/o/29514191/rsid/bd5a4d2b-fbd1-4a65-b141-c3a26cd7d771/u_uid/0/u_vod/1/u_device/embed_all/u_devicekey/_embed_web/lip/176.39.55.69*asn/type.live/chunklist-sid4735267628921352326-b700000.m3u8
