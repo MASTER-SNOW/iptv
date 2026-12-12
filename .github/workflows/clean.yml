@@ -1,0 +1,16 @@
+name: Clean old runs
+on:
+  schedule:
+    - cron: '17 3 * * *'
+  workflow_dispatch:
+permissions:
+  actions: write
+jobs:
+  clean:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          gh run list --status completed --created "<$(date -d '3 days ago' +%F)" --limit 500 --json databaseId -q '.[].databaseId' | xargs -r -n1 gh run delete
