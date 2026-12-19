@@ -1,0 +1,130 @@
+[
+  {
+    "url": "https://raw.githubusercontent.com/romirom11/ua-tv-playlist/main/playlist.m3u",
+    "name": "romirom11/ua-tv-playlist/playlist.m3u"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/ITSDaRkNNova/IPTV_EU/main/playlists/ukraine.m3u8",
+    "name": "ITSDaRkNNova/IPTV_EU/playlists/ukraine.m3u8"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/troypaha-netizen/my-iptv-playlist/main/my-iptv.m3u",
+    "name": "troypaha-netizen/my-iptv-playlist/my-iptv.m3u"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/troypaha-netizen/my-iptv-playlist/main/original.m3u",
+    "name": "troypaha-netizen/my-iptv-playlist/original.m3u"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/AndrePyk/iptv/main/playlist.m3u8",
+    "name": "AndrePyk/iptv/playlist.m3u8"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/ribert-tv/IPTV-RIBERT/main/data/base.m3u",
+    "name": "ribert-tv/IPTV-RIBERT/data/base.m3u"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/blackxaker/ua_iptv_test/main/playlist.m3u8",
+    "name": "blackxaker/ua_iptv_test/playlist.m3u8"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/blackxaker/ua_iptv_test/main/playlist_with_space.m3u8",
+    "name": "blackxaker/ua_iptv_test/playlist_with_space.m3u8"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/blackxaker/ua_iptv_test/main/ua.m3u8",
+    "name": "blackxaker/ua_iptv_test/ua.m3u8"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/substanc1/iptv-ukraine/main/streams/ua.m3u",
+    "name": "substanc1/iptv-ukraine/streams/ua.m3u"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/aaandrey53/iptv_ukraine/main/ukraine_channels_clean.m3u8",
+    "name": "aaandrey53/iptv_ukraine/ukraine_channels_clean.m3u8"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/aaandrey53/iptv_ukraine/main/ukraine_channels_with_marafon.m3u8",
+    "name": "aaandrey53/iptv_ukraine/ukraine_channels_with_marafon.m3u8"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/serj76544-dotcom/Radio-Ukraine-iptv-list/main/Radio%20Ukraine.m3u",
+    "name": "serj76544-dotcom/Radio-Ukraine-iptv-list/Radio Ukraine.m3u"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/ATimUK/iptv_ua/main/iptv.m3u8",
+    "name": "ATimUK/iptv_ua/iptv.m3u8"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/neonamega-ops/iptv-ua-ru/main/playlist.m3u",
+    "name": "neonamega-ops/iptv-ua-ru/playlist.m3u"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/slava-67/TV/IPTV/ua.m3u",
+    "name": "tavily/https://raw.githubusercontent.com/slava-67/TV/IPTV/ua.m3u"
+  },
+  {
+    "url": "https://iptv.org.ua/iptv/ua.m3u",
+    "name": "tavily/https://iptv.org.ua/iptv/ua.m3u"
+  },
+  {
+    "url": "https://mater.com.ua/ip/ua.m3u",
+    "name": "tavily/https://mater.com.ua/ip/ua.m3u"
+  },
+  {
+    "url": "https://iptv.org.ua/iptv/tva4.m3u",
+    "name": "tavily/https://iptv.org.ua/iptv/tva4.m3u"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/slava-67/TV/refs/heads/IPTV/avto-iptv-tva.m3u",
+    "name": "tavily/https://raw.githubusercontent.com/slava-67/TV/refs/heads/IPTV/avto-iptv-tva.m3u"
+  },
+  {
+    "url": "https://tva.in.ua/iptv/ua.m3u",
+    "name": "tavily/https://tva.in.ua/iptv/ua.m3u"
+  },
+  {
+    "url": "https://tva.org.ua/ip/sam/ua.m3u",
+    "name": "tavily/https://tva.org.ua/ip/sam/ua.m3u"
+  },
+  {
+    "url": "https://iptv.org.ua/iptv/iptv.m3u",
+    "name": "tavily/https://iptv.org.ua/iptv/iptv.m3u"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/slava-67/TV/IPTV/iptv.m3u",
+    "name": "tavily/https://raw.githubusercontent.com/slava-67/TV/IPTV/iptv.m3u"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/slava-67/TV/IPTV/tva1.m3u",
+    "name": "tavily/https://raw.githubusercontent.com/slava-67/TV/IPTV/tva1.m3u"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/slava-67/TV/refs/heads/IPTV/tva1.m3u",
+    "name": "tavily/https://raw.githubusercontent.com/slava-67/TV/refs/heads/IPTV/tva1.m3u"
+  },
+  {
+    "url": "https://iptv.org.ua/iptv/tva1.m3u",
+    "name": "tavily/https://iptv.org.ua/iptv/tva1.m3u"
+  },
+  {
+    "url": "https://tva.org.ua/ip/albdroid.m3u",
+    "name": "tavily/https://tva.org.ua/ip/albdroid.m3u"
+  },
+  {
+    "url": "https://tva.org.ua/ip/kino18.m3u",
+    "name": "tavily/https://tva.org.ua/ip/kino18.m3u"
+  },
+  {
+    "url": "https://tva.org.ua/ip/edem.m3u",
+    "name": "tavily/https://tva.org.ua/ip/edem.m3u"
+  },
+  {
+    "url": "https://tva.org.ua/ip/ru/ru-reg.m3u",
+    "name": "tavily/https://tva.org.ua/ip/ru/ru-reg.m3u"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8",
+    "name": "tavily/https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8"
+  }
+]
