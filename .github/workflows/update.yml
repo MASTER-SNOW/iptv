@@ -3,7 +3,7 @@ name: Update playlist
 on:
   workflow_dispatch:
   schedule:
-    - cron: "0 */3 * * *"
+    - cron: "0 5,11,17 * * *"
 
 permissions:
   contents: write
@@ -22,6 +22,7 @@ jobs:
       - run: python check.py
         env:
           GITHUB_TOKEN: ${{ secrets.MY_GH_TOKEN }}
+          TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}
       - name: Звіт
         run: |
           names() { grep '^#EXTINF' "$1" | sed 's/.*,//' | sort -u; }
@@ -38,9 +39,7 @@ jobs:
       - run: |
           git config user.name "bot"
           git config user.email "bot@example.com"
-          git add playlist.m3u
+          git add playlist.m3u sources.json history.json
           git commit -m "update playlist" || exit 0
           git pull --rebase --autostash -X theirs
           git push
-         
-         

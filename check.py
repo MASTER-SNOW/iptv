@@ -49,6 +49,24 @@ SEARCH_QUERIES = [
     "UA RU BY m3u8",
     "ukr rus bel tv playlist",
     "ua-ru-by channels",
+    "україна iptv",
+    "українські канали m3u",
+    "ukraine iptv playlist",
+    "ukrainian tv playlist",
+    "ua iptv m3u8",
+    "ukr iptv",
+    "украина iptv",
+    "украинские каналы m3u",
+    "украинские тв каналы плейлист",
+    "iptv плейлист украина",
+    "украинское тв m3u8",
+    "укр каналы iptv",
+    "ukraine channels m3u8",
+    "ukrainian iptv list",
+    "ukraine live tv m3u",
+    "ukrainian tv channels playlist",
+    "iptv ua free",
+    "ukraine free iptv",
 ]
 
 MAX_REPOS_PER_QUERY = 100
@@ -100,19 +118,26 @@ def has_target_country(text):
     for info, _ in parse_m3u(text):
         if re.search(r'tvg-country="(UA|RU|BY|UKR|RUS|BLR|BEL)', info, re.IGNORECASE):
             return True
+        if re.search(r'tvg-id="[^"]*\.ua"', info, re.IGNORECASE):
+            return True
+        if re.search(r'group-title="[^"]*(Ukrain|Україн|Украин)', info, re.IGNORECASE):
+            return True
+        if re.search(r'[іїєґІЇЄҐ]', info):
+            return True
     return False
 
 
 def discover_github():
     found = []
+    seen_repos = set()
     print("Шукаю нові GitHub-репозиторії...")
     for query in SEARCH_QUERIES:
         print("Пошук:", query)
-        time.sleep(3)
+        time.sleep(4)
         try:
             r = requests.get(
                 "https://api.github.com/search/repositories",
-                params={"q": query, "sort": "updated", "per_page": 20},
+                params={"q": query, "sort": "updated", "per_page": 50},
                 headers=API_HEADERS,
                 timeout=20,
             )
@@ -123,6 +148,9 @@ def discover_github():
                 if repo.get("archived"):
                     continue
                 name = repo["full_name"]
+                if name in seen_repos:
+                    continue
+                seen_repos.add(name)
                 branch = repo.get("default_branch", "master")
                 try:
                     tr = requests.get(
@@ -157,6 +185,66 @@ def discover_github():
         except Exception as e:
             print("Помилка GitHub:", e)
     print("Нових джерел знайдено:", len(found))
+    return found
+
+
+TAVILY_KEY = os.environ.get("TAVILY_API_KEY", "")
+# Години за UTC, коли Tavily запускається за розкладом (07:00, 13:00, 19:00 за Києвом взимку)
+TAVILY_HOURS = (5, 11, 17)
+
+TAVILY_QUERIES = [
+    "ukraine iptv m3u playlist ua tv channels",
+    "russia iptv m3u playlist ru tv channels",
+    "belarus iptv m3u playlist by tv channels",
+]
+
+
+def discover_tavily():
+    found = []
+    if not TAVILY_KEY:
+        return found
+    manual = os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch"
+    if not manual and datetime.now(timezone.utc).hour not in TAVILY_HOURS:
+        print("Tavily: пропускаю, зараз не його час")
+        return found
+    print("Шукаю через Tavily...")
+    for query in TAVILY_QUERIES:
+        try:
+            r = requests.post(
+                "https://api.tavily.com/search",
+                headers={"Authorization": f"Bearer {TAVILY_KEY}"},
+                json={"query": query, "max_results": 20},
+                timeout=30,
+            )
+            if r.status_code != 200:
+                print("Tavily:", r.status_code)
+                continue
+            for res in r.json().get("results", []):
+                page = res.get("url", "")
+                links = set()
+                if page.lower().endswith((".m3u", ".m3u8")):
+                    links.add(page)
+                else:
+                    try:
+                        html = requests.get(page, headers=HEADERS, timeout=20).text
+                    except Exception:
+                        html = ""
+                    links.update(re.findall(r'https?://[^\s"\'<>]+\.m3u8?', html))
+                for link in links:
+                    link = re.sub(
+                        r"https://github\.com/([^/]+/[^/]+)/blob/",
+                        r"https://raw.githubusercontent.com/\1/",
+                        link,
+                    )
+                    try:
+                        text = requests.get(link, headers=HEADERS, timeout=20).text
+                    except Exception:
+                        continue
+                    if text.lstrip().startswith("#EXTM3U") and has_target_country(text):
+                        found.append({"url": link, "name": "tavily/" + link})
+        except Exception as e:
+            print("Помилка Tavily:", e)
+    print("Tavily знайшов джерел:", len(found))
     return found
 
 
@@ -253,7 +341,8 @@ def drop_stubs(items):
             bad.update(m[1] for m in members)
     print("Заглушок прибрано:", len(bad))
     # без кадру відео канал вважається неробочим
-    good = [i for i, h in zip(items, hashes) if h is not None and i[1] not in bad]
+    good = [i for i, h in zip(items, hashes)
+            if i[1] not in bad and (h is not None or re.search(r'tvg-id="[^"]*\.ua"', i[0], re.IGNORECASE))]
     print("Без відео прибрано:", sum(h is None for h in hashes))
     return good
 
@@ -261,7 +350,7 @@ def drop_stubs(items):
 def build():
     start = time.time()
 
-    new = discover_github()
+    new = discover_github() + discover_tavily()
     update_registry(new)
     sources = get_sources()
     print("Усього джерел:", len(sources))
@@ -331,4 +420,3 @@ def build():
 
 if __name__ == "__main__":
     build()
-                     
