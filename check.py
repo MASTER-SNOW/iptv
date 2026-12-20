@@ -89,6 +89,22 @@ def save_json(path, data):
         json.dump(data, f, ensure_ascii=False, indent=2)
 
 
+def due(history, name, hours):
+    """True, якщо задача name не запускалась останні hours годин."""
+    last = history.get("_state", {}).get(name)
+    if not last:
+        return True
+    try:
+        age = datetime.now(timezone.utc) - datetime.fromisoformat(last)
+        return age.total_seconds() >= hours * 3600
+    except Exception:
+        return True
+
+
+def mark(history, name):
+    history.setdefault("_state", {})[name] = datetime.now(timezone.utc).isoformat()
+
+
 def load_text(url):
     return requests.get(url, headers=HEADERS, timeout=30).text
 
@@ -127,8 +143,13 @@ def has_target_country(text):
     return False
 
 
-def discover_github():
+def discover_github(history):
     found = []
+    manual = os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch"
+    if not manual and not due(history, "github", GITHUB_EVERY_HOURS):
+        print("GitHub-пошук: пропускаю, шукав нещодавно")
+        return found
+    mark(history, "github")
     seen_repos = set()
     print("Шукаю нові GitHub-репозиторії...")
     for query in SEARCH_QUERIES:
@@ -189,8 +210,12 @@ def discover_github():
 
 
 TAVILY_KEY = os.environ.get("TAVILY_API_KEY", "")
-# Години за UTC, коли Tavily запускається за розкладом (07:00, 13:00, 19:00 за Києвом взимку)
-TAVILY_HOURS = (5, 11, 17)
+# Tavily не частіше, ніж раз на стільки годин (ручний запуск ігнорує це)
+TAVILY_EVERY_HOURS = 5
+# Пошук нових репозиторіїв на GitHub не частіше, ніж раз на стільки годин
+GITHUB_EVERY_HOURS = 20
+# Скільки годин пам'ятати результат перевірки картинки (ffmpeg)
+FRAME_CACHE_HOURS = 24
 
 TAVILY_QUERIES = [
     "ukraine iptv m3u playlist ua tv channels",
@@ -199,14 +224,15 @@ TAVILY_QUERIES = [
 ]
 
 
-def discover_tavily():
+def discover_tavily(history):
     found = []
     if not TAVILY_KEY:
         return found
     manual = os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch"
-    if not manual and datetime.now(timezone.utc).hour not in TAVILY_HOURS:
-        print("Tavily: пропускаю, зараз не його час")
+    if not manual and not due(history, "tavily", TAVILY_EVERY_HOURS):
+        print("Tavily: пропускаю, шукав нещодавно")
         return found
+    mark(history, "tavily")
     print("Шукаю через Tavily...")
     for query in TAVILY_QUERIES:
         try:
@@ -322,9 +348,31 @@ def channel_name(info):
     return " ".join(name.split())
 
 
-def drop_stubs(items):
+def cached_frame(history, url):
+    """Повертає (є_кеш, хеш). Кеш діє FRAME_CACHE_HOURS годин."""
+    e = history.get(url, {})
+    t = e.get("frame_time")
+    if t:
+        try:
+            age = datetime.now(timezone.utc) - datetime.fromisoformat(t)
+            if age.total_seconds() < FRAME_CACHE_HOURS * 3600:
+                return True, e.get("frame")
+        except Exception:
+            pass
+    return False, None
+
+
+def drop_stubs(items, history):
+    todo = [i for i in items if not cached_frame(history, i[1])[0]]
+    print("Картинку перевіряю наново:", len(todo), "з", len(items))
     with ThreadPoolExecutor(8) as ex:
-        hashes = list(ex.map(frame_hash, items))
+        fresh = list(ex.map(frame_hash, todo))
+    now = datetime.now(timezone.utc).isoformat()
+    for item, h in zip(todo, fresh):
+        entry = history.setdefault(item[1], {})
+        entry["frame"] = h
+        entry["frame_time"] = now
+    hashes = [cached_frame(history, i[1])[1] for i in items]
     groups = []
     for item, h in zip(items, hashes):
         if h is None:
@@ -350,7 +398,8 @@ def drop_stubs(items):
 def build():
     start = time.time()
 
-    new = discover_github() + discover_tavily()
+    history = read_json(HISTORY, {})
+    new = discover_github(history) + discover_tavily(history)
     update_registry(new)
     sources = get_sources()
     print("Усього джерел:", len(sources))
@@ -379,12 +428,11 @@ def build():
     with ThreadPoolExecutor(MAX_WORKERS) as ex:
         results = list(ex.map(alive, candidates))
 
-    history = read_json(HISTORY, {})
     now = datetime.now(timezone.utc).isoformat()
     working = []
     for item, ok in results:
         info, url, source = item
-        history[url] = {"source": source, "last_check": now, "status": "working" if ok else "dead"}
+        history.setdefault(url, {}).update({"source": source, "last_check": now, "status": "working" if ok else "dead"})
         # канали з manual.m3u лишаються завжди, навіть якщо з сервера GitHub не відкриваються
         if ok or source == "manual.m3u":
             working.append(item)
@@ -393,7 +441,7 @@ def build():
 
     # ручні канали не перевіряємо на заглушки
     manual_items = [i for i in working if i[2] == "manual.m3u"]
-    working = drop_stubs([i for i in working if i[2] != "manual.m3u"]) + manual_items
+    working = drop_stubs([i for i in working if i[2] != "manual.m3u"], history) + manual_items
 
     with open(OUTPUT, "w", encoding="utf-8") as f:
         f.write("#EXTM3U\n")
