@@ -43,3 +43,22 @@ jobs:
           git commit -m "update playlist" || exit 0
           git pull --rebase --autostash -X theirs
           git push
+      - name: Повідомлення в Telegram
+        if: always()
+        env:
+          TG_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TG_CHAT: ${{ secrets.TELEGRAM_CHAT_ID }}
+          JOB_STATUS: ${{ job.status }}
+        run: |
+          if [ -z "$TG_TOKEN" ] || [ -z "$TG_CHAT" ]; then exit 0; fi
+          if [ "$JOB_STATUS" = "success" ] && [ -f new_names.txt ]; then
+            OLD=$(wc -l < old_names.txt)
+            NEW=$(wc -l < new_names.txt)
+            ADD=$(comm -13 old_names.txt new_names.txt | wc -l)
+            DEL=$(comm -23 old_names.txt new_names.txt | wc -l)
+            TEXT="Плейлист оновлено: було $OLD, стало $NEW (додано $ADD, прибрано $DEL)"
+          else
+            TEXT="Оновлення плейлиста завершилось з помилкою. Відкрий Actions у репозиторії."
+          fi
+          curl -s "https://api.telegram.org/bot$TG_TOKEN/sendMessage" \
+            --data-urlencode "chat_id=$TG_CHAT" --data-urlencode "text=$TEXT" > /dev/null || true
