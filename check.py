@@ -214,8 +214,10 @@ TAVILY_KEY = os.environ.get("TAVILY_API_KEY", "")
 TAVILY_EVERY_HOURS = 20
 # Пошук нових репозиторіїв на GitHub не частіше, ніж раз на стільки годин
 GITHUB_EVERY_HOURS = 20
-# Скільки годин пам'ятати результат перевірки картинки (ffmpeg)
-FRAME_CACHE_HOURS = 24
+# Скільки годин пам'ятати результат перевірки картинки (ffmpeg):
+# канал із нормальним кадром перевіряємо рідко, канал без кадру пробуємо частіше
+FRAME_CACHE_OK_HOURS = 24 * 7
+FRAME_CACHE_NONE_HOURS = 24 * 3
 
 TAVILY_QUERIES = [
     "ukraine iptv m3u playlist ua tv channels",
@@ -355,7 +357,8 @@ def cached_frame(history, url):
     if t:
         try:
             age = datetime.now(timezone.utc) - datetime.fromisoformat(t)
-            if age.total_seconds() < FRAME_CACHE_HOURS * 3600:
+            limit = FRAME_CACHE_OK_HOURS if e.get("frame") is not None else FRAME_CACHE_NONE_HOURS
+            if age.total_seconds() < limit * 3600:
                 return True, e.get("frame")
         except Exception:
             pass
