@@ -28,6 +28,7 @@ INITIAL_SOURCES = [
     "https://iptv-org.github.io/iptv/countries/by.m3u",
     "https://iptv-org.github.io/iptv/languages/ukr.m3u",
     "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8",
+    "https://iptv-org.github.io/iptv/categories/xxx.m3u",
 ]
 
 SEARCH_QUERIES = [
@@ -67,6 +68,9 @@ SEARCH_QUERIES = [
     "ukrainian tv channels playlist",
     "iptv ua free",
     "ukraine free iptv",
+    "iptv xxx m3u",
+    "iptv 18+ playlist",
+    "adult tv channels m3u8",
 ]
 
 MAX_REPOS_PER_QUERY = 100
@@ -121,7 +125,21 @@ def parse_m3u(text):
     return items
 
 
+ADULT_RE = re.compile(
+    r"adult|xxx|18\+|porn|erotic|\bsex\b|эрот|ерот|для дорослих|для взрослых|"
+    r"playboy|hustler|brazzers|penthouse|dorcel|redlight|private tv|venus",
+    re.IGNORECASE,
+)
+
+
+def is_adult(info):
+    """Канали для дорослих беремо з будь-якої країни."""
+    return bool(ADULT_RE.search(info))
+
+
 def is_target_channel(info):
+    if is_adult(info):
+        return True
     allowed = {"UA", "UKR", "UKRAINE", "RU", "RUS", "RUSSIA", "BY", "BLR", "BEL", "BELARUS"}
     match = re.search(r'tvg-country="([^"]+)"', info, re.IGNORECASE)
     if match:
@@ -132,6 +150,8 @@ def is_target_channel(info):
 
 def has_target_country(text):
     for info, _ in parse_m3u(text):
+        if is_adult(info):
+            return True
         if re.search(r'tvg-country="(UA|RU|BY|UKR|RUS|BLR|BEL)', info, re.IGNORECASE):
             return True
         if re.search(r'tvg-id="[^"]*\.ua"', info, re.IGNORECASE):
@@ -223,6 +243,8 @@ TAVILY_QUERIES = [
     "ukraine iptv m3u playlist ua tv channels",
     "russia iptv m3u playlist ru tv channels",
     "belarus iptv m3u playlist by tv channels",
+    "adult xxx tv channels iptv m3u playlist",
+    "erotic 18+ tv channels iptv m3u8 playlist",
 ]
 
 
