@@ -210,8 +210,8 @@ def discover_github(history):
 
 
 TAVILY_KEY = os.environ.get("TAVILY_API_KEY", "")
-# Tavily не частіше, ніж раз на стільки годин (ручний запуск ігнорує це)
-TAVILY_EVERY_HOURS = 5
+# Tavily не частіше, ніж раз на стільки годин, тобто раз на добу (ручний запуск ігнорує це)
+TAVILY_EVERY_HOURS = 20
 # Пошук нових репозиторіїв на GitHub не частіше, ніж раз на стільки годин
 GITHUB_EVERY_HOURS = 20
 # Скільки годин пам'ятати результат перевірки картинки (ffmpeg)
