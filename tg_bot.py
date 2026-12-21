@@ -142,7 +142,12 @@ def main():
     if not TOKEN:
         print("TELEGRAM_TOKEN не задано, пропускаю")
         return
-    data = api("getUpdates", timeout=0, allowed_updates='["message"]')
+    me = api("getMe").get("result", {})
+    print("Бот:", me.get("username"))
+    hook = api("getWebhookInfo").get("result", {})
+    if hook.get("url"):
+        print("УВАГА: встановлено webhook, getUpdates не працюватиме:", hook.get("url"))
+    data = api("getUpdates", timeout=0)
     updates = data.get("result", [])
     print("Нових повідомлень:", len(updates))
     last = None
