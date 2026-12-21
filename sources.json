@@ -126,5 +126,41 @@
   {
     "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8",
     "name": "tavily/https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/playem69/iptv/main/playlist.m3u",
+    "name": "playem69/iptv/playlist.m3u"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/702studio/iptv-18-kirik/main/playlist.m3u",
+    "name": "702studio/iptv-18-kirik/playlist.m3u"
+  },
+  {
+    "url": "https://adultiptv.net/videos.m3u8",
+    "name": "tavily/https://adultiptv.net/videos.m3u8"
+  },
+  {
+    "url": "https://adultiptv.net/chs.m3u",
+    "name": "tavily/https://adultiptv.net/chs.m3u"
+  },
+  {
+    "url": "https://iptvmate.net/files/xxx.m3u",
+    "name": "tavily/https://iptvmate.net/files/xxx.m3u"
+  },
+  {
+    "url": "https://iptvmate.net/files/adult.m3u",
+    "name": "tavily/https://iptvmate.net/files/adult.m3u"
+  },
+  {
+    "url": "https://adultm3u.com/dl/x-adultm3u-com-07-03-2022-2.m3u",
+    "name": "tavily/https://adultm3u.com/dl/x-adultm3u-com-07-03-2022-2.m3u"
+  },
+  {
+    "url": "https://adultm3u.com/dl/x-adultm3u-com-07-03-2022.m3u",
+    "name": "tavily/https://adultm3u.com/dl/x-adultm3u-com-07-03-2022.m3u"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/ccostano/IPTV/master/adult.m3u",
+    "name": "tavily/https://raw.githubusercontent.com/ccostano/IPTV/master/adult.m3u"
   }
 ]
