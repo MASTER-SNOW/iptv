@@ -2,6 +2,7 @@
 import os
 import re
 import sys
+from datetime import datetime, timedelta, timezone
 import requests
 
 TOKEN = os.environ.get("TELEGRAM_TOKEN", "").strip()
@@ -10,6 +11,23 @@ BASE = os.path.dirname(os.path.abspath(__file__))
 MANUAL = os.path.join(BASE, "manual.m3u")
 PLAYLIST = os.path.join(BASE, "playlist.m3u")
 STREAM_HEADERS = {"User-Agent": "VLC/3.0.18 LibVLC/3.0.18"}
+
+CATEGORY = "Тест"  # категорія (group-title), у яку потрапляють канали, додані через бота
+
+
+def today():
+    """Дата за київським часом (UTC+2 взимку, UTC+3 влітку)."""
+    try:
+        from zoneinfo import ZoneInfo
+        return datetime.now(ZoneInfo("Europe/Kyiv"))
+    except Exception:
+        return datetime.now(timezone.utc) + timedelta(hours=2)
+
+
+def make_info(name):
+    d = today()
+    return f'#EXTINF:-1 group-title="{CATEGORY}" added="{d:%Y-%m-%d}",{name} ({d:%d.%m})'
+
 
 HELP = (
     "Надішли посилання на канал, можна з назвою:\n"
@@ -86,7 +104,7 @@ def append_to(path, name, url):
         return False
     if not text.endswith("\n"):
         text += "\n"
-    text += f"#EXTINF:-1,{name}\n{url}\n"
+    text += f"{make_info(name)}\n{url}\n"
     write(path, text)
     return True
 
