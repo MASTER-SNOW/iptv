@@ -64,6 +64,17 @@ jobs:
                   a, b = max(0, m.start() - 160), min(len(js), m.end() + 260)
                   print("   >>", re.sub(r"\s+", " ", js[a:b]))
                   break
+          print("\n######## com.js ПОВНІСТЮ")
+          try:
+              print(requests.get(urljoin(r.url, "/com.js"), headers=H, timeout=30).text)
+          except Exception as e:
+              print("ПОМИЛКА", e)
+          print("\n######## ВБУДОВАНІ СКРИПТИ СТОРІНКИ")
+          for i, blk in enumerate(re.findall(r'<script(?![^>]*\bsrc=)[^>]*>(.*?)</script>', t, re.S | re.I)):
+              if len(blk.strip()) < 20:
+                  continue
+              print(f"--- блок {i}, {len(blk)} знаків:")
+              print(blk[:3500])
           mu = re.findall(r'https?:[^\s"\'<>\\]+\.m3u8[^\s"\'<>\\]*', t)
           if mu:
               rr = requests.get(mu[0], headers=dict(H, Referer=r.url), timeout=30)
