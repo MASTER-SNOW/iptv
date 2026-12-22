@@ -162,5 +162,33 @@
   {
     "url": "https://raw.githubusercontent.com/ccostano/IPTV/master/adult.m3u",
     "name": "tavily/https://raw.githubusercontent.com/ccostano/IPTV/master/adult.m3u"
+  },
+  {
+    "url": "https://iptv.org.ua/iptv/avto-full.m3u",
+    "name": "tavily/https://iptv.org.ua/iptv/avto-full.m3u"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/slava-67/TV/IPTV/avto-full.m3u",
+    "name": "tavily/https://raw.githubusercontent.com/slava-67/TV/IPTV/avto-full.m3u"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/slava-67/TV/refs/heads/IPTV/avto-full.m3u",
+    "name": "tavily/https://raw.githubusercontent.com/slava-67/TV/refs/heads/IPTV/avto-full.m3u"
+  },
+  {
+    "url": "https://myplaylists.github.io/iptv/ua.m3u",
+    "name": "tavily/https://myplaylists.github.io/iptv/ua.m3u"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/slava-67/TV/IPTV/sport.m3u",
+    "name": "tavily/https://raw.githubusercontent.com/slava-67/TV/IPTV/sport.m3u"
+  },
+  {
+    "url": "https://iptv.org.ua/iptv/sport.m3u",
+    "name": "tavily/https://iptv.org.ua/iptv/sport.m3u"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/slava-67/TV/refs/heads/IPTV/sport.m3u",
+    "name": "tavily/https://raw.githubusercontent.com/slava-67/TV/refs/heads/IPTV/sport.m3u"
   }
 ]
