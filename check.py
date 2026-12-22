@@ -109,6 +109,36 @@ def mark(history, name):
     history.setdefault("_state", {})[name] = datetime.now(timezone.utc).isoformat()
 
 
+# Посилання з "живим" токеном містять unix-час (10 цифр), після якого вони не працюють.
+EXPIRY_RE = re.compile(r"(?<![0-9])((?:1[6-9]|20)[0-9]{8})(?![0-9])")
+EXPIRED_KEEP_DAYS = 7  # старіші мітки часу не чіпаємо: це, найімовірніше, не токен
+
+
+def is_expired(url, now=None):
+    now = now or time.time()
+    for ts in EXPIRY_RE.findall(url):
+        ts = int(ts)
+        if now - EXPIRED_KEEP_DAYS * 86400 < ts < now:
+            return True
+    return False
+
+
+def prune_manual():
+    """Видаляє з manual.m3u канали, у яких минув термін дії токена в посиланні."""
+    if not os.path.exists(MANUAL):
+        return
+    with open(MANUAL, encoding="utf-8") as f:
+        items = parse_m3u(f.read())
+    kept = [(i, u) for i, u in items if not is_expired(u)]
+    removed = len(items) - len(kept)
+    if removed:
+        with open(MANUAL, "w", encoding="utf-8") as f:
+            f.write("#EXTM3U\n")
+            for info, url in kept:
+                f.write(info + "\n" + url + "\n")
+    print("Прострочених каналів прибрано з manual.m3u:", removed)
+
+
 def load_text(url):
     return requests.get(url, headers=HEADERS, timeout=30).text
 
@@ -423,6 +453,7 @@ def drop_stubs(items, history):
 def build():
     start = time.time()
 
+    prune_manual()
     history = read_json(HISTORY, {})
     new = discover_github(history) + discover_tavily(history)
     update_registry(new)

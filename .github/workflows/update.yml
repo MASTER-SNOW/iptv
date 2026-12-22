@@ -43,7 +43,7 @@ jobs:
       - run: |
           git config user.name "bot"
           git config user.email "bot@example.com"
-          git add playlist.m3u sources.json history.json
+          git add playlist.m3u manual.m3u sources.json history.json
           git commit -m "update playlist" || exit 0
           git pull --rebase --autostash -X theirs
           git push
