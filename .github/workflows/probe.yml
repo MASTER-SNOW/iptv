@@ -45,4 +45,27 @@ jobs:
                       show(urljoin(r.url, f), referer=r.url, depth=depth + 1)
 
           show(os.environ["URL"])
+
+          print("\n######## ДЕТАЛІ")
+          r = requests.get(os.environ["URL"], headers=H, timeout=30)
+          t = r.text
+          for m in re.finditer(r'\.m3u8', t):
+              a, b = max(0, m.start() - 700), min(len(t), m.end() + 700)
+              print("--- контекст m3u8:", re.sub(r"\s+", " ", t[a:b]))
+              break
+          for sc in ["/pl_t_1_03.js", "/com.js"]:
+              try:
+                  js = requests.get(urljoin(r.url, sc), headers=H, timeout=30).text
+              except Exception as e:
+                  print(sc, "ПОМИЛКА", e)
+                  continue
+              print(f"--- {sc}: {len(js)} байт")
+              for m in re.finditer(r'm3u8|[?&]k=|sha|md5|crypto|hash|token|btoa|atob', js, re.I):
+                  a, b = max(0, m.start() - 160), min(len(js), m.end() + 260)
+                  print("   >>", re.sub(r"\s+", " ", js[a:b]))
+                  break
+          mu = re.findall(r'https?:[^\s"\'<>\\]+\.m3u8[^\s"\'<>\\]*', t)
+          if mu:
+              rr = requests.get(mu[0], headers=dict(H, Referer=r.url), timeout=30)
+              print("--- m3u8 відповідь:", rr.status_code, rr.headers.get("content-type"), rr.text[:300].replace("\n", " | "))
           PY
