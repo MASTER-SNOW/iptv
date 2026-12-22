@@ -1,0 +1,48 @@
+name: Link check
+
+on:
+  workflow_dispatch:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install requests
+      - run: |
+          python3 - <<'PY'
+          import re, requests
+          from urllib.parse import urljoin
+          text = open("playlist.m3u", encoding="utf-8").read().splitlines()
+          url = None
+          for i, l in enumerate(text):
+              if 'tvg-id="auto-pervyj-kanal"' in l:
+                  url = text[i + 1].strip()
+          print("посилання є:", bool(url), (url or "")[:60])
+          UA = "Mozilla/5.0 (Linux; Android 13; Redmi Note 13 Pro) AppleWebKit/537.36 Chrome/120 Mobile Safari/537.36"
+          variants = {
+              "без заголовків": {"User-Agent": UA},
+              "з Referer viks.tv": {"User-Agent": UA, "Referer": "https://viks.tv/"},
+              "Referer + Origin": {"User-Agent": UA, "Referer": "https://viks.tv/", "Origin": "https://viks.tv"},
+          }
+          first = None
+          for name, h in variants.items():
+              try:
+                  r = requests.get(url, headers=h, timeout=25)
+                  print(f"[{name}] {r.status_code} {r.headers.get('content-type')} | CORS: {r.headers.get('access-control-allow-origin')} | {r.text[:40]!r}")
+                  if r.status_code == 200 and first is None:
+                      first = r
+              except Exception as e:
+                  print(f"[{name}] помилка", e)
+          if first is not None:
+              lines = [l for l in first.text.splitlines() if l and not l.startswith("#")]
+              print("рядків-посилань у плейлисті:", len(lines), "| перший:", (lines[0][:90] if lines else None))
+              if lines:
+                  sub = urljoin(url, lines[0])
+                  r2 = requests.get(sub, headers={"User-Agent": UA}, timeout=25)
+                  print("підплейлист:", r2.status_code, "| CORS:", r2.headers.get("access-control-allow-origin"), "|", r2.text[:40].replace("\n", " "))
+                  seg = [l for l in r2.text.splitlines() if l and not l.startswith("#")]
+                  if seg:
+                      r3 = requests.get(urljoin(sub, seg[0]), headers={"User-Agent": UA}, timeout=25)
+                      print("перший відеофрагмент:", r3.status_code, r3.headers.get("content-type"), "| CORS:", r3.headers.get("access-control-allow-origin"), "| байт:", len(r3.content))
+          PY
