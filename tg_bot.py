@@ -12,7 +12,8 @@ MANUAL = os.path.join(BASE, "manual.m3u")
 PLAYLIST = os.path.join(BASE, "playlist.m3u")
 STREAM_HEADERS = {"User-Agent": "VLC/3.0.18 LibVLC/3.0.18"}
 
-CATEGORY = "Нові (нестабільні тест)"  # категорія (group-title), у яку потрапляють канали, додані через бота
+# Категорія (group-title) для каналів з бота: "Нові 22.12 тест", де 22.12 це дата додавання
+CATEGORY_TEMPLATE = "Нові {date} тест"
 
 
 def today():
@@ -26,7 +27,8 @@ def today():
 
 def make_info(name):
     d = today()
-    return f'#EXTINF:-1 group-title="{CATEGORY}" added="{d:%Y-%m-%d}",{name} ({d:%d.%m})'
+    category = CATEGORY_TEMPLATE.format(date=f"{d:%d.%m}")
+    return f'#EXTINF:-1 group-title="{category}" added="{d:%Y-%m-%d}",{name}'
 
 
 HELP = (
