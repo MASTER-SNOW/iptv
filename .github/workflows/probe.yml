@@ -1,0 +1,48 @@
+name: Probe page
+
+on:
+  workflow_dispatch:
+    inputs:
+      url:
+        description: "Адреса сторінки для перевірки"
+        required: true
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          URL: ${{ github.event.inputs.url }}
+        run: |
+          python3 - <<'PY'
+          import os, re, requests
+          from urllib.parse import urljoin
+          H = {"User-Agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 Chrome/120 Mobile Safari/537.36"}
+
+          def show(url, referer=None, depth=0):
+              h = dict(H)
+              if referer:
+                  h["Referer"] = referer
+              try:
+                  r = requests.get(url, headers=h, timeout=30)
+              except Exception as e:
+                  print("  " * depth, "ПОМИЛКА", url, e)
+                  return
+              t = r.text
+              print("  " * depth + f"== {r.status_code} {len(t)} байт {r.url}")
+              iframes = re.findall(r'<iframe[^>]+src=["\']([^"\']+)', t, re.I)
+              scripts = re.findall(r'<script[^>]+src=["\']([^"\']+)', t, re.I)
+              m3u8 = sorted(set(re.findall(r'https?:[^\s"\'<>\\]+\.m3u8[^\s"\'<>\\]*', t)))
+              print("  " * depth + "iframe:", iframes[:10])
+              print("  " * depth + "script src:", [s for s in scripts if not re.search(r'jquery|google|yandex|metrika|analytics', s, re.I)][:12])
+              print("  " * depth + "m3u8:", m3u8[:10])
+              for m in re.finditer(r'oxax|hls|player|\.m3u8|stream', t, re.I):
+                  a, b = max(0, m.start() - 90), min(len(t), m.end() + 140)
+                  print("  " * depth + "  ...", re.sub(r"\s+", " ", t[a:b]))
+                  break
+              if depth < 2:
+                  for f in iframes[:3]:
+                      show(urljoin(r.url, f), referer=r.url, depth=depth + 1)
+
+          show(os.environ["URL"])
+          PY
