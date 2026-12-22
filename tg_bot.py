@@ -12,7 +12,7 @@ MANUAL = os.path.join(BASE, "manual.m3u")
 PLAYLIST = os.path.join(BASE, "playlist.m3u")
 STREAM_HEADERS = {"User-Agent": "VLC/3.0.18 LibVLC/3.0.18"}
 
-CATEGORY = "Тест"  # категорія (group-title), у яку потрапляють канали, додані через бота
+CATEGORY = "Нові (нестабільні тест)"  # категорія (group-title), у яку потрапляють канали, додані через бота
 
 
 def today():
