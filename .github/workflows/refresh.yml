@@ -1,0 +1,33 @@
+name: Refresh links
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "10 */3 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-links
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests playwright
+      - run: python -m playwright install --with-deps firefox
+      - run: python refresh.py
+      - run: |
+          git config user.name "bot"
+          git config user.email "bot@example.com"
+          git add manual.m3u playlist.m3u
+          git diff --cached --quiet && exit 0
+          git commit -m "Оновлено посилання каналів"
+          git pull --rebase --autostash -X theirs
+          git push
