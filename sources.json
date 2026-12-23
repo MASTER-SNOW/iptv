@@ -190,5 +190,29 @@
   {
     "url": "https://raw.githubusercontent.com/slava-67/TV/refs/heads/IPTV/sport.m3u",
     "name": "tavily/https://raw.githubusercontent.com/slava-67/TV/refs/heads/IPTV/sport.m3u"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/slava-67/TV/IPTV/avto.m3u",
+    "name": "tavily/https://raw.githubusercontent.com/slava-67/TV/IPTV/avto.m3u"
+  },
+  {
+    "url": "https://iptv.org.ua/iptv/avto.m3u",
+    "name": "tavily/https://iptv.org.ua/iptv/avto.m3u"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ua.m3u",
+    "name": "tavily/https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ua.m3u"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/slava-67/TV/IPTV/kino-plus.m3u",
+    "name": "tavily/https://raw.githubusercontent.com/slava-67/TV/IPTV/kino-plus.m3u"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/slava-67/TV/refs/heads/IPTV/kino-plus.m3u",
+    "name": "tavily/https://raw.githubusercontent.com/slava-67/TV/refs/heads/IPTV/kino-plus.m3u"
+  },
+  {
+    "url": "https://iptv.org.ua/iptv/kino-plus.m3u",
+    "name": "tavily/https://iptv.org.ua/iptv/kino-plus.m3u"
   }
 ]
