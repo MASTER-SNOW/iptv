@@ -20,7 +20,10 @@ jobs:
                   url = text[i + 1].strip()
           print("посилання є:", bool(url), (url or "")[:60])
           UA = "Mozilla/5.0 (Linux; Android 13; Redmi Note 13 Pro) AppleWebKit/537.36 Chrome/120 Mobile Safari/537.36"
+          FF = "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:121.0) Gecko/20100101 Firefox/121.0"
           variants = {
+              "той самий браузер (Firefox UA), інший сервер": {"User-Agent": FF},
+              "Firefox UA + Referer": {"User-Agent": FF, "Referer": "https://viks.tv/"},
               "без заголовків": {"User-Agent": UA},
               "з Referer viks.tv": {"User-Agent": UA, "Referer": "https://viks.tv/"},
               "Referer + Origin": {"User-Agent": UA, "Referer": "https://viks.tv/", "Origin": "https://viks.tv"},
