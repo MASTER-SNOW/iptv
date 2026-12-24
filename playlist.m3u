@@ -95,8 +95,6 @@ https://streaming.televizor-24-tochka.ru/live/27.m3u8
 https://cdn15.live-tv.cloud/ua_infinitas_tv/pixel-abr/playlist.m3u8
 #EXTINF:-1 tvg-id="PLUSPLUS.ua@SD" tvg-logo="https://i.imgur.com/9bPhStm.png" group-title="Kids",PLUSPLUS
 http://194.213.121.1:4321/udp/228.0.3.61:1234
-#EXTINF:-1 tvg-id="PravdaTUTLviv.ua@SD" tvg-logo="https://i.imgur.com/IloW37o.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Undefined",PravdaTUT Lviv
-http://138.201.201.47//playlist.php?id=pravda_lviv
 #EXTINF:-1 tvg-id="RadaTV.ua@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Rada_TV_%282021%29.svg/960px-Rada_TV_%282021%29.svg.png" group-title="Legislative",Rada TV (720p)
 https://cdn15.live-tv.cloud/ua_infinitas_tv/rada-abr/playlist.m3u8
 #EXTINF:-1 tvg-id="RenomeTV.ua@SD" tvg-logo="https://i.imgur.com/qL1uNlW.png" group-title="General",Renome TV (576p)
@@ -113,8 +111,6 @@ http://cdn10.live-tv.od.ua:8081/sferarv/sferarv-abr/playlist.m3u8
 https://hls.simon.ua/live-HD/live/playlist.m3u8
 #EXTINF:-1 tvg-id="SK1.ua@SD" tvg-logo="https://i.imgur.com/XiXwr5h.png" group-title="News",SK 1 (720p)
 http://cdn10.live-tv.od.ua:8081/sk1zt/sk1zt720p/playlist.m3u8
-#EXTINF:-1 tvg-id="SuspilneDonbas.ua@SD" tvg-logo="https://i.imgur.com/GPXrpJC.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="General",Suspilne. Donbas
-http://138.201.201.47/playlist.php?id=suspilne-donbas
 #EXTINF:-1 tvg-id="Svarozhychy.ua@SD" tvg-logo="https://i.imgur.com/VnAgQA4.png" group-title="Entertainment",Svarozhychy (1080p)
 http://svarozhichi.cdn-03.cosmonova.net.ua/mobile-app/main/svarozhichi/master.m3u8
 #EXTINF:-1 tvg-id="Tavriya.ru@SD" tvg-logo="https://i.imgur.com/gqung6i.png" group-title="General",Tavriya (576p)
@@ -123,8 +119,6 @@ https://streaming.televizor-24-tochka.ru/live/24.m3u8
 https://stream.rai.ua/rai/stream.m3u8
 #EXTINF:-1 tvg-id="TET.ua@SD" tvg-logo="https://i.imgur.com/Wu6wtbe.png" group-title="Undefined",TET (1080p)
 http://edge02.cdn.omxx.net/live/ua/ua/unit/tet/index.m3u8
-#EXTINF:-1 tvg-id="TV7Kharkiv.ua@SD" tvg-logo="https://images.seeklogo.com/logo-png/43/1/channel-7-kharkiv-logo-png_seeklogo-439929.png" group-title="Entertainment",TV7 Kharkiv (576p)
-https://twitch.n4ri.xyz/tv7kharkov/index.m3u8
 #EXTINF:-1 tvg-id="TVA.ua@SD" tvg-logo="https://i.imgur.com/PtTQ5lv.png" group-title="Undefined",TVA (Ukraine) (576p)
 http://hls.cdn.ua/tva.ua_live/livestream/chunklist_w396178779.m3u8
 #EXTINF:-1 tvg-id="TvoyeKinoAction.ua@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/51/%D0%A2%D0%B2%D0%BE%D1%94_%D0%BA%D1%96%D0%BD%D0%BE_Action_2025.png" group-title="Movies",Tvoye Kino Action
@@ -137,8 +131,6 @@ http://194.213.121.1:4321/udp/228.0.3.175:1234
 http://194.213.121.1:4321/udp/228.0.0.42:1234
 #EXTINF:-1 tvg-id="ViasatEpicDrama.uk@Ukraine" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e1/Viasat_Epic_Drama_2026.svg" group-title="Series",Viasat Epic Drama Ukraine (576p)
 http://195.189.60.253/118/index.m3u8
-#EXTINF:-1 tvg-id="ViasatKinoComedy.ua@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/7/73/Viasat_Kino_Comedy_2025.svg/revision/latest?cb=20250506212506" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Comedy;Movies",Viasat Kino Comedy
-http://138.201.201.47/playlist.php?id=viasat_comedy
 #EXTINF:-1 tvg-id="ZaTV.ru@SD" tvg-logo="https://i.imgur.com/pVPTl8J.png" group-title="General",Za! TV (576p)
 https://streaming.televizor-24-tochka.ru/live/25.m3u8
 #EXTINF:-1 tvg-id="3ABNRussia.ru@SD" tvg-logo="https://i.imgur.com/4fhBbam.png" group-title="Religious",3ABN Russia (720p)
@@ -203,6 +195,8 @@ http://185.37.150.46/Karusel/index.m3u8
 http://88.218.242.237:8001/Cartoon_Classics
 #EXTINF:-1 tvg-id="Channel8Novosibirsk.ru@SD" tvg-logo="https://i.imgur.com/eHGETvU.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0" group-title="General",Channel 8 Novosibirsk (480i)
 https://live-8knsk.cdnvideo.ru/8knsk/stream1/playlist.m3u8
+#EXTINF:-1 tvg-id="Channel10.ru@SD" tvg-logo="https://i.imgur.com/k8JjFDw.png" group-title="General",Channel 10 (Russia) (576i)
+https://bl.rutube.ru/livestream/c9e26bf5c003fd8d477200065ca1a05f/index.m3u8?e=2072611029&s=eqlTXebDP9wSWTZgre6BwQ&scheme=https
 #EXTINF:-1 tvg-id="Channel12.ru@SD" tvg-logo="https://i.imgur.com/OA9hm6e.png" group-title="General",Channel 12 (1080p)
 https://12channel.bonus-tv.ru/cdn/12channel/playlist.m3u8
 #EXTINF:-1 tvg-id="Channel16.ru@SD" tvg-logo="https://i.imgur.com/7tNDKHe.png" group-title="General",Channel-16 (406p) [Not 24/7]
@@ -283,6 +277,8 @@ https://fs.uplink.kz/kinoseria/mono.m3u8?token=onlinetv
 http://185.121.1.163:8083/Kinouzhas/index.m3u8
 #EXTINF:-1 tvg-id="KlukvaTV.ru@SD" tvg-logo="https://static.kion.ru/tv/channels/images/formats/BLACK_AND_WHITE_40b55fc4ef89aea4a0dff4477f5c14e7.png" group-title="Entertainment",Klukva TV (1080p)
 https://klukva.mediacdn.ru/cdn/klukva/playlist.m3u8
+#EXTINF:-1 tvg-id="KongressTV.ru@SD" tvg-logo="https://tvcongress.ru/bitrix/templates/mbntheme/img/logo_tvc.svg" group-title="General",Kongress TV (1080p)
+https://live-3.otcnet.ru/congresstv/index.m3u8
 #EXTINF:-1 tvg-id="KrikTV.ru@SD" tvg-logo="https://i.imgur.com/rtuChZR.png" group-title="News",Krik-TV (1080p)
 http://cdn-01.bonus-tv.ru/kriktv_edge/playlist.m3u8
 #EXTINF:-1 tvg-id="KulinarTV.ru@SD" tvg-logo="https://smotret.tv/images/kulinar-tv.webp" group-title="Cooking",Kulinar TV (576p)
@@ -477,6 +473,8 @@ https://live-3.otcnet.ru/sportivny/index.m3u8
 https://dash2.antik.sk/live/test_star_cinema_atktv/playlist.m3u8
 #EXTINF:-1 tvg-id="StranaFM.ru@SD" tvg-logo="https://i.imgur.com/WsPlKJJ.png" group-title="Music",Strana FM (720p)
 https://live-stranafm.cdnvideo.ru/stranafm/smil:stranafm.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="Subbota.ru@SD" tvg-logo="https://i.imgur.com/nsk8PpB.png" group-title="Entertainment",Subbota! (1080p)
+https://bl.rutube.ru/livestream/310744c10a5809da38aa445c952976da/index.m3u8?e=2066519758&s=dmUf6BUQzDBTwtQOseAfog&scheme=https
 #EXTINF:-1 tvg-id="Surgut24.ru@SD" tvg-logo="https://i.imgur.com/OxvqXMt.png" group-title="Undefined",Surgut 24
 https://sitv.ru/vgtrk/stv.m3u8
 #EXTINF:-1 tvg-id="SvoyoTV.ru@SD" tvg-logo="https://i.imgur.com/3cP2fmX.png" group-title="Undefined",Svoyo TV (1080p)
@@ -521,6 +519,8 @@ http://tvoetv.space:8080/tvoetv_humor/index.m3u8
 https://bl.rutube.ru/livestream/5c9327074e25ca86f3111d4085cbbb65/index.m3u8?e=2066519758&s=9cPc1rCGu6M932eqrifRhQ&scheme=https
 #EXTINF:-1 tvg-id="UgraTV.ru@SD" tvg-logo="https://i.imgur.com/561FRwI.png" group-title="Undefined",Ugra-TV (1080p)
 https://live-ugratv.cdnvideo.ru/ugratv/ugratv/playlist.m3u8
+#EXTINF:-1 tvg-id="UniverTV.ru@SD" tvg-logo="https://i.imgur.com/r3u0mxr.png" group-title="Undefined",Univer TV (1080p)
+https://cdn.universmotri.ru/live/smil:univer.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="UnknownRussia.ru@HD" tvg-logo="https://i.imgur.com/W7ste2f.png" group-title="Undefined",Unknown Russia HD (1080p)
 http://185.23.80.23:8080/NeizvestnayaRossia/index.m3u8
 #EXTINF:-1 tvg-id="Ural24.ru@SD" tvg-logo="https://i.imgur.com/eoI4KuB.png" group-title="General",Ural 24 (1080p)
@@ -563,6 +563,8 @@ https://tvzvezda.bonus-tv.ru/cdn/tvzvezda/playlist.m3u8
 http://tvzvezda.bonus-tv.ru/cdn/zvezdaplus/playlist.m3u8
 #EXTINF:-1 tvg-id="Belarus4.by@Gomel" tvg-logo="https://i.imgur.com/XNkQrMr.png" group-title="General",Belarus-4 Gomel (1080p)
 https://live.dc.beltelecom.by/trkgomel/trkgomel.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="Belarus24.by@SD" tvg-logo="https://i.imgur.com/BP7tY6F.png" group-title="News",Belarus-24 (576p)
+http://ott-7.sevstar.net/belarus24/index.m3u8
 #EXTINF:-1 tvg-id="RTGint.ru@SD" tvg-logo="https://i.imgur.com/ZpUNou4.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="Travel",RTG int.
 http://213.91.179.28:8000/play/a0bw
 #EXTINF:-1 tvg-id="STV.by@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%B1%D0%B5%D0%BB%D0%BE%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D1%82%D0%B5%D0%BB%D0%B5%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B0_%C2%AB%D0%A1%D0%A2%D0%92%C2%BB.svg/960px-%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%B1%D0%B5%D0%BB%D0%BE%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D1%82%D0%B5%D0%BB%D0%B5%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B0_%C2%AB%D0%A1%D0%A2%D0%92%C2%BB.svg.png" group-title="General",STV (Belarus) (720p)
@@ -603,8 +605,6 @@ https://svs.itworkscdn.net/nour1satlive/livestream/playlist.m3u8
 https://svs.itworkscdn.net/nour8satlive/livestream/playlist.m3u8
 #EXTINF:-1 tvg-name="Aliman TV" tvg-logo="" tvg-id="AlImanTV.lb" tvg-chno="10" group-title="Lebanon",Aliman TV
 https://svs.itworkscdn.net/alimanlive/imantv.smil/playlist.m3u8
-#EXTINF:-1 tvg-name="Al Ittihad" tvg-logo="" tvg-id="AlIttihadTV.lb" tvg-chno="11" group-title="Lebanon",Al Ittihad
-http://185.105.4.151:8080/_defapp_/ittihad/index.m3u8
 #EXTINF:-1 tvg-name="CharityTV" tvg-logo="" tvg-id="CharityTV.lb" tvg-chno="12" group-title="Lebanon",CharityTV
 http://185.105.4.236:1935/live/ngrp:livestream_all/live.m3u8
 #EXTINF:-1 tvg-name="ALWifak News TV" tvg-logo="" tvg-id="ALWifakNewsTV.lb" tvg-chno="14" group-title="Lebanon",ALWifak News TV
@@ -665,16 +665,18 @@ https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/index.m3u8
 https://stream.skynewsarabia.com/hls/sna.m3u8
 #EXTINF:-1 tvg-name="RT العربية" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Russia-today-logo.svg/500px-Russia-today-logo.svg.png" tvg-id="RTArabic.ru" tvg-chno="8" group-title="News (AR)",RT العربية
 https://rt-arb.rttv.com/dvr/rtarab/playlist.m3u8
-#EXTINF:-1 tvg-name="Sahara 24 صحراء" tvg-logo="https://i.imgur.com/nOkf1fU.png" tvg-id="Sahara-24.mr" tvg-chno="9" group-title="News (AR)",Sahara 24 صحراء
-https://live.saharamedias.net:3317/live/shara24live.m3u8
 #EXTINF:-1 tvg-name="DW" tvg-logo="https://i.imgur.com/A1xzjOI.png" tvg-id="DWEnglish.de" tvg-chno="5" group-title="News",DW
 https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8
+#EXTINF:-1 tvg-name="Al Jazeera" tvg-logo="https://i.imgur.com/BB93NQP.png" tvg-id="AlJazeeraEnglish.qa" tvg-chno="6" group-title="News",Al Jazeera
+https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8
 #EXTINF:-1 tvg-name="NBC News NOW" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/nbc-news-now-uk.png" tvg-id="NBCNewsNOW.us" tvg-chno="9" group-title="News",NBC News NOW
 https://d1si3n1st4nkgb.cloudfront.net/10502/88896001/hls/master.m3u8?ads.xumo_channelId=88896001
 #EXTINF:-1 tvg-name="CBS News" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/cbs-news-us.png" tvg-id="CBSNews.us" tvg-chno="12" group-title="News",CBS News
 https://dai.google.com/linear/hls/event/Sid4xiTQTkCT1SLu6rjUSQ/master.m3u8
 #EXTINF:-1 tvg-name="LiveNOW from FOX" tvg-logo="https://i.imgur.com/1JnyzHv.png" tvg-id="LiveNOWFromFOX.us" tvg-chno="14" group-title="News",LiveNOW from FOX
 https://fox-foxnewsnow-vizio.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-name="India Today" tvg-logo="https://i.imgur.com/koFYddE.png" tvg-id="IndiaToday.in" tvg-chno="17" group-title="News",India Today
+https://indiatodaylive.akamaized.net/hls/live/2014320/indiatoday/indiatodaylive/playlist.m3u8
 #EXTINF:-1 tvg-name="Scripps News" tvg-logo="https://i.imgur.com/UfN6aAi.png" tvg-id="ScrippsNews.us" tvg-chno="28" group-title="News",Scripps News
 https://content.uplynk.com/channel/4bb4901b934c4e029fd4c1abfc766c37.m3u8
 #EXTINF:-1 tvg-name="Global News" tvg-logo="https://i.imgur.com/xk1QOhW.png" tvg-id="GlobalNews.ca" tvg-chno="33" group-title="News",Global News
@@ -838,9 +840,17 @@ https://flussonic.mkpnet.ru/tv-66968914d630446e/video.m3u8
 #EXTINF:-1 tvg-id="Mult.ru" tvg-logo="https://epg.iptvx.one/picons/mult.png" tvg-language="rus" group-title="Мультфільми | RUS",Мульт
 http://flussonic.mkpnet.ru/tv-c8b065a591077c26/video.m3u8
 #EXTINF:-1 tvg-id="Mult.ru" tvg-language="rus" group-title="Мультфільми | RUS",Мульт
+http://tv.ttk.mx:9054
+#EXTINF:-1 tvg-id="Mult.ru" tvg-language="rus" group-title="Мультфільми | RUS",Мульт
 https://flussonic.mkpnet.ru/tv-c8b065a591077c26/video.m3u8
+#EXTINF:-1 tvg-id="Mult.ru" tvg-language="rus" group-title="Мультфільми | RUS",Мульт HD
+http://tv.ttk.mx:9086
 #EXTINF:-1 tvg-id="Multilandia.ru" tvg-language="rus" group-title="Мультфільми | RUS",Мультиландия
 https://flussonic.mkpnet.ru/tv-89530153f25733fe/video.m3u8
+#EXTINF:-1 tvg-id="Multimuzyka.ru" tvg-language="rus" group-title="Мультфільми | RUS",Мультимузыка
+http://tv.ttk.mx:9045
+#EXTINF:-1 tvg-id="O.ru" tvg-language="rus" group-title="Мультфільми | RUS",О!
+http://tv.ttk.mx:9092
 #EXTINF:-1 tvg-id="Solnce.ru" tvg-logo="https://iptvx.one/picons/solnce.png" tvg-language="rus" group-title="Мультфільми | RUS",Солнце
 http://tv.mediacdn.ru/live/solntse/playlist_3000k.m3u8
 #EXTINF:-1 tvg-id="Solnce.ru" tvg-logo="https://naggdd.github.io/iptv/logos/solnce.png" tvg-language="rus" group-title="Мультфільми | RUS",Солнце (2)
@@ -849,6 +859,12 @@ https://tv.mediacdn.ru/live/solntse/playlist.m3u8
 http://flussonic.mkpnet.ru/tv-4af112c31b77e2a8/video.m3u8
 #EXTINF:-1 tvg-id="STSkids.ru" tvg-language="rus" group-title="Мультфільми | RUS",СТС Kids
 https://flussonic.mkpnet.ru/tv-4af112c31b77e2a8/video.m3u8
+#EXTINF:-1 tvg-id="SuperGeroi.ru" tvg-language="rus" group-title="Мультфільми | RUS",Супергерои
+http://tv.ttk.mx:9194
+#EXTINF:-1 tvg-id="Unikum.ru" tvg-language="rus" group-title="Мультфільми | RUS",Уникум
+http://tv.ttk.mx:9026
+#EXTINF:-1 tvg-id="HHQ.ru" tvg-language="rus" group-title="Пізнавальні | RUS",HHQ
+https://bl.rutube.ru/livestream/2d7fa51716500fba52586d594201777f/index.m3u8?s=LL6wZuR9QbfTZXShLxZG8A&e=2088677572&scheme=https
 #EXTINF:-1 tvg-id="LoveNature.ca" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBA3400003IP_20260421T142045SQUARE.png" tvg-language="rus" group-title="Пізнавальні | RUS",Love Nature 4K
 https://jmp2.uk/stvp-USBA3400003IP
 #EXTINF:-1 tvg-id="RTDocumentary.ru" tvg-language="rus" group-title="Пізнавальні | RUS",RTД
@@ -867,12 +883,22 @@ https://flussonic.mkpnet.ru/tv-7c57a4c3f9a896ea/video.m3u8
 https://flussonic.mkpnet.ru/tv-7a85ea25208f5bf7/video.m3u8
 #EXTINF:-1 tvg-id="Doctor.ru" tvg-logo="https://iptvx.one/picons/doktor.png" tvg-language="rus" group-title="Пізнавальні | RUS",Доктор
 http://45.11.139.43:8555/doctor/index.m3u8
+#EXTINF:-1 tvg-id="Doctor.ru" tvg-language="rus" group-title="Пізнавальні | RUS",Доктор
+http://tv.ttk.mx:9058
+#EXTINF:-1 tvg-id="ZhivayaPlaneta.ru" tvg-language="rus" group-title="Пізнавальні | RUS",Живая планета
+http://tv.ttk.mx:9047
+#EXTINF:-1 tvg-id="Istoriya.ru" tvg-language="rus" group-title="Пізнавальні | RUS",История
+http://tv.ttk.mx:9048
 #EXTINF:-1 tvg-id="MoyaPlaneta.ru" tvg-language="rus" group-title="Пізнавальні | RUS",Моя планета
-http://5.188.221.43:8080/play/moya_planeta
+http://tv.ttk.mx:9040
 #EXTINF:-1 tvg-id="MoyaPlaneta.ru" tvg-language="rus" group-title="Пізнавальні | RUS",Моя планета
 http://vod.tuva.ru/myplanet/index.m3u8
 #EXTINF:-1 tvg-id="MoyaPlaneta.ru" tvg-language="rus" group-title="Пізнавальні | RUS",Моя Планета
 https://flussonic.mkpnet.ru/tv-6febc5aecf84848d/video.m3u8
+#EXTINF:-1 tvg-id="MoyaPlaneta.ru" tvg-language="rus" group-title="Пізнавальні | RUS",Моя планета HD
+http://tv.ttk.mx:9087
+#EXTINF:-1 tvg-id="MY.ru" tvg-language="rus" group-title="Пізнавальні | RUS",Мы
+https://bl.rutube.ru/livestream/ee431650738a594119c3516ceda72775/index.m3u8?s=HNFoO39ll0AO8Jlto_ypRA&e=2088677585&scheme=https
 #EXTINF:-1 tvg-id="Nauka.ru" tvg-language="rus" group-title="Пізнавальні | RUS",Наука
 https://vod.tuva.ru/nauka2/index.m3u8
 #EXTINF:-1 tvg-id="NashaTema.ru" tvg-logo="http://epg.it999.ru/img2/2433.png" tvg-language="rus" group-title="Пізнавальні | RUS",Наша Тема
@@ -881,6 +907,14 @@ http://live-3.otcnet.ru/nashatema/index.m3u8
 https://flussonic.mkpnet.ru/tv-c922a9201f5073f8/video.m3u8
 #EXTINF:-1 tvg-id="Neizvestnayaplaneta.ru" tvg-language="rus" group-title="Пізнавальні | RUS",Неизвестная Планета
 http://stitch.teletarget.ru/api/v1/hls/vintera/neplaneta/index.m3u8
+#EXTINF:-1 tvg-id="Okhotairybalka.ru" tvg-language="rus" group-title="Пізнавальні | RUS",Охота и рыбалка
+http://tv.ttk.mx:9034
+#EXTINF:-1 tvg-id="Ohotnikirybolov.ru" tvg-language="rus" group-title="Пізнавальні | RUS",Охотник и рыболов
+https://bl.rutube.ru/livestream/1da5d92af8c55b16241f1eb12a27f00c/index.m3u8?s=vYCmLclOucYNY5BCQjSTUQ&e=2088677561&scheme=https
+#EXTINF:-1 tvg-id="OhotnikirybolovInt.ru" tvg-language="rus" group-title="Пізнавальні | RUS",Охотник и рыболов Int.
+https://bl.rutube.ru/livestream/1da5d92af8c55b16241f1eb12a27f00c/index.m3u8?s=QzqPo5cuxaeOJDvPy-nBvg&e=2070623488&scheme=https
+#EXTINF:-1 tvg-id="Poehali.ru" tvg-language="rus" group-title="Пізнавальні | RUS",Поехали!
+http://tv.ttk.mx:9082
 #EXTINF:-1 tvg-id="TNVPlanet.ru" tvg-logo="https://epg.iptvx.one/picons/tnv.png" tvg-language="rus" group-title="Пізнавальні | RUS",ТНВ Планета
 http://planeta.mediacdn.ru/cdn/tnvplanet/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="Dyvy.handyman.ua" tvg-language="ukr" group-title="Пізнавальні | UKR",Handyman
@@ -897,6 +931,8 @@ https://playout-stream.adt-playout.top/player/video/8f53295a73878494e9bc8dd6c3c7
 https://playout-stream.adt-playout.top/player/video/fa7cdfad1a5aaf8370ebeda47a1ff1c3/6763/master.m3u8?subs=1
 #EXTINF:-1 tvg-id="A2.ru" tvg-language="rus" group-title="Серіали | RUS",Amedia 2
 https://flussonic.mkpnet.ru/tv-cad19a32f4a82824/video.m3u8
+#EXTINF:-1 tvg-id="A2.ru" tvg-language="rus" group-title="Серіали | RUS",Amedia 2 HD
+http://tv.ttk.mx:9156
 #EXTINF:-1 tvg-id="AmediaHit.ru" tvg-language="rus" group-title="Серіали | RUS",Amedia Hit
 https://flussonic.mkpnet.ru/tv-8f04998179283ee5/video.m3u8
 #EXTINF:-1 tvg-id="Smotrim100Lyubov.ru@SD" tvg-logo="https://i.imgur.com/4EFh0nu.png" tvg-language="rus" group-title="Серіали | RUS",Smotrim 100% Lyubov (720p)
@@ -937,8 +973,6 @@ http://kinowalk.hopto.org/blockbusterstime_live
 https://kinowalk.hopto.org/blockbusterstime_live
 #EXTINF:-1 tvg-logo="https://kinowalk.hopto.org/web/image/198/128x128?unique=2026-02-21%2020:43:54.719669&access_token=d72013c7-a66f-4533-b976-2972f914ad73" group-title="Фільми | RUS" tvg-language="rus" tvg-id="OnlineCinema.3bb2f44321ea",ChowAmigo
 http://kinowalk.hopto.org/chowamigo_live
-#EXTINF:-1 group-title="Фільми | RUS" tvg-language="rus" tvg-id="OnlineCinema.3bb2f44321ea",ChowAmigo
-https://kinowalk.hopto.org/chowamigo_live
 #EXTINF:-1 tvg-logo="https://images.live.vkvideo.ru/user/23803295/avatar?change_time=1767804459&croped=1&mh=140&mw=140" group-title="Фільми | RUS" tvg-language="rus" tvg-id="OnlineCinema.bf941da350ef",Cinema Time
 http://kinowalk.hopto.org/cinematime_live
 #EXTINF:-1 group-title="Фільми | RUS" tvg-language="rus" tvg-id="OnlineCinema.bf941da350ef",Cinema Time
@@ -954,8 +988,6 @@ https://kinowalk.hopto.org/igrocomp_live
 #EXTINF:-1 tvg-logo="https://kinowalk.hopto.org/web/image/230/128x128?unique=2026-02-26%2021:02:41.011694&access_token=9007c630-e160-4d49-b6fc-9766b5ab629b" group-title="Фільми | RUS" tvg-language="rus" tvg-id="OnlineCinema.4675eb1623a5",IGROComp Films
 http://kinowalk.hopto.org/igrocomp_live
 #EXTINF:-1 group-title="Фільми | RUS" tvg-language="rus" tvg-id="OnlineCinema.cf0f8a351a9f",JTX Online
-http://kinowalk.hopto.org/jtxonline_live
-#EXTINF:-1 group-title="Фільми | RUS" tvg-language="rus" tvg-id="OnlineCinema.cf0f8a351a9f",JTX Online
 https://kinowalk.hopto.org/jtxonline_live
 #EXTINF:-1 tvg-logo="https://static.goodgame.ru/files/avatars/av_1639851_aMJG.jpg" group-title="Фільми | RUS" tvg-language="rus" tvg-id="OnlineCinema.dbf0577418c1",K1n0man1a
 http://kinowalk.hopto.org/kinomania_stream_live
@@ -965,16 +997,12 @@ http://kinowalk.hopto.org/poe2proxodim_live
 http://kinowalk.hopto.org/kinolampa_live
 #EXTINF:-1 group-title="Фільми | RUS" tvg-language="rus" tvg-id="OnlineCinema.63b8aca976e8",Kinolampa
 https://kinowalk.hopto.org/kinolampa_live
-#EXTINF:-1 group-title="Фільми | RUS" tvg-language="rus" tvg-id="OnlineCinema.c4ef82da72b2",KinoMix
-https://kinowalk.hopto.org/yurich_kinomix_live
 #EXTINF:-1 tvg-logo="https://s10.iimage.su/s/09/glnHYskxv2p5gbVU2IQmh2ziUa3ABgGuDfZ0jS6XJ.png" group-title="Фільми | RUS" tvg-language="rus" tvg-id="OnlineCinema.c4ef82da72b2",KinoMix Юрич
 http://kinowalk.hopto.org/yurich_kinomix_live
 #EXTINF:-1 group-title="Фільми | RUS" tvg-language="rus" tvg-id="OnlineCinema.ee02bd8ab8cd",Kinowalk
 https://kinowalk.hopto.org/kinowalk_live
 #EXTINF:-1 tvg-logo="https://images.live.vkvideo.ru/user/20428041/avatar?change_time=1766171277&croped=1&mh=140&mw=140" group-title="Фільми | RUS" tvg-language="rus" tvg-id="OnlineCinema.ee02bd8ab8cd",Kinowalk_tv
 http://kinowalk.hopto.org/kinowalk_live
-#EXTINF:-1 tvg-logo="https://kinowalk.hopto.org/web/image/234/128x128?unique=2026-03-03%2011:23:02.745062&access_token=784ff379-6d4c-4f30-a16b-2b8cccf7de95" group-title="Фільми | RUS" tvg-language="rus" tvg-id="OnlineCinema.82168faa28f1",Kycman
-http://kinowalk.hopto.org/kycman_live
 #EXTINF:-1 group-title="Фільми | RUS" tvg-language="rus" tvg-id="OnlineCinema.82168faa28f1",Kycman
 https://kinowalk.hopto.org/kycman_live
 #EXTINF:-1 tvg-logo="https://images.live.vkvideo.ru/user/18907130/avatar?change_time=1734455298&croped=1&mh=140&mw=140" group-title="Фільми | RUS" tvg-language="rus" tvg-id="OnlineCinema.e7ac4b01f21f",lampoTV
@@ -1015,10 +1043,10 @@ http://kinowalk.hopto.org/serialtv_live
 https://kinowalk.hopto.org/serialtv_live
 #EXTINF:-1 tvg-id="Smotrim100Klassika.ru@SD" tvg-logo="https://i.imgur.com/aASNpKq.png" group-title="Фільми | RUS" tvg-language="rus",Smotrim 100% Klassika (720p)
 https://stream.smotrim.ru/hls/fasttv03/playlist_3.m3u8
+#EXTINF:-1 tvg-logo="https://headicon.trovo.live/user/3gipwbqaaaaabdcw4ebxkdmnda.jpeg" group-title="Фільми | RUS" tvg-language="rus" tvg-id="OnlineCinema.27dd43afe0a4",SmotrimVmeste
+http://kinowalk.hopto.org/frxnkl1n_live
 #EXTINF:-1 group-title="Фільми | RUS" tvg-language="rus" tvg-id="StarCinema.ru",Star Cinema
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=4158
-#EXTINF:-0 group-title="Фільми | RUS" tvg-language="rus" tvg-id="OnlineCinema.e8a0006f9436",swat2k
-https://kinowalk.hopto.org/swat2k_live
 #EXTINF:-1 tvg-logo="https://kinowalk.hopto.org/web/image/124/128x128?unique=2026-07-25%2013:44:26.077501&access_token=f037e8a6-3dab-48b7-916a-625f52c1c10e" group-title="Фільми | RUS" tvg-language="rus" tvg-id="OnlineCinema.aef625d0a79e",TimeToHorror
 http://kinowalk.hopto.org/timetohorror_live
 #EXTINF:-1 group-title="Фільми | RUS" tvg-language="rus" tvg-id="OnlineCinema.aef625d0a79e",TimeToHorror
@@ -1033,6 +1061,8 @@ http://kinowalk.hopto.org/topmomentlive_live
 https://kinowalk.hopto.org/topmomentlive_live
 #EXTINF:-1 tvg-id="TV1000RussianKinoGlobal.ru@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/TV1000_%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B5_%D0%BA%D0%B8%D0%BD%D0%BE_2014.png/1280px-TV1000_%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B5_%D0%BA%D0%B8%D0%BD%D0%BE_2014.png" group-title="Фільми | RUS" tvg-language="rus",TV1000 Russian Kino Global
 http://213.91.179.28:8000/play/a0bx
+#EXTINF:-1 group-title="Фільми | RUS" tvg-language="rus" tvg-id="vijuTV1000russkoe.ru",TV1000 русское кино
+http://tv.ttk.mx:9183
 #EXTINF:-1 tvg-logo="https://images.live.vkplay.ru/user/19154240/avatar?change_time=1720968476&croped=1&mh=140&mw=140" group-title="Фільми | RUS" tvg-language="rus" tvg-id="OnlineCinema.f8bf269d703b",VHS Forever
 http://kinowalk.hopto.org/vhs-forever_live
 #EXTINF:-0 group-title="Фільми | RUS" tvg-language="rus" tvg-id="OnlineCinema.f8bf269d703b",VHS Forever
@@ -1059,26 +1089,52 @@ https://kinowalk.hopto.org/wfliq_live
 http://kinowalk.hopto.org/vhs90e_live
 #EXTINF:-1 group-title="Фільми | RUS" tvg-language="rus" tvg-id="Detskoekino.ru",Детское кино
 https://kino-1.catcast.tv/content/40427/index.m3u8
+#EXTINF:-1 group-title="Фільми | RUS" tvg-language="rus" tvg-id="Domkino.ru",Дом кино
+http://tv.ttk.mx:9079
 #EXTINF:-1 tvg-logo="https://naggdd.github.io/iptv/logos/dom_kino.png" group-title="Фільми | RUS" tvg-language="rus" tvg-id="Domkino.ru",Дом Кино
 https://streaming.thestream.cyou/live/44.m3u8
 #EXTINF:-1 tvg-logo="https://naggdd.github.io/iptv/logos/dom_kino.png" group-title="Фільми | RUS" tvg-language="rus" tvg-id="Domkino.ru",Дом Кино (2)
 https://streaming.televizor-24-tochka.ru/live/44.m3u8
+#EXTINF:-1 group-title="Фільми | RUS" tvg-language="rus" tvg-id="DomkinoPremium.ru",Дом Кино Премиум HD
+http://tv.ttk.mx:9084
 #EXTINF:-1 group-title="Фільми | RUS" tvg-language="rus" tvg-id="Dorama.ru",Дорама
 https://fs.uplink.kz/dorama/tracks-v1a1/mono.ts.m3u8?token=onlinetv
+#EXTINF:-1 group-title="Фільми | RUS" tvg-language="rus" tvg-id="Evrokino.ru",Еврокино
+http://tv.ttk.mx:9030
+#EXTINF:-1 group-title="Фільми | RUS" tvg-language="rus" tvg-id="IllusionPlus.ru",Иллюзион+
+http://tv.ttk.mx:9028
+#EXTINF:-1 group-title="Фільми | RUS" tvg-language="rus" tvg-id="KinoTV.ru",Кино ТВ
+http://tv.ttk.mx:9046
 #EXTINF:-1 tvg-logo="https://iptvx.one/picons/kino-tv.png" group-title="Фільми | RUS" tvg-language="rus" tvg-id="KinoTV.ru",Кино ТВ
 http://vod.tuva.ru/kinotv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Фільми | RUS" tvg-language="rus" tvg-id="KinoTV.ru",Кино ТВ (2)
 https://vod.tuva.ru/kinotv/index.m3u8
+#EXTINF:-1 group-title="Фільми | RUS" tvg-language="rus" tvg-id="KinoTV.ru",Кино ТВ HD
+http://tv.ttk.mx:9113
 #EXTINF:-1 group-title="Фільми | RUS" tvg-language="rus" tvg-id="Kinomix.ru",Киномикс
 http://93.170.254.17/Kinomiks/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 group-title="Фільми | RUS" tvg-language="rus" tvg-id="Kinomix.ru",Киномикс
+http://tv.ttk.mx:9199
+#EXTINF:-1 group-title="Фільми | RUS" tvg-language="rus" tvg-id="Kinopokaz.ru",Кинопоказ
+http://tv.ttk.mx:9150
+#EXTINF:-1 group-title="Фільми | RUS" tvg-language="rus" tvg-id="Kinopremyera.ru",Кинопремьера HD
+http://tv.ttk.mx:9162
 #EXTINF:-1 group-title="Фільми | RUS" tvg-language="rus" tvg-id="KinoSat.ru",Киносат
 https://flussonic.mkpnet.ru/tv-e055808223a74709/video.m3u8
+#EXTINF:-1 group-title="Фільми | RUS" tvg-language="rus" tvg-id="Kinosvidanie.ru",Киносвидание
+http://tv.ttk.mx:9164
 #EXTINF:-1 group-title="Фільми | RUS" tvg-language="rus" tvg-id="Kinosvidanie.ru",Киносвидание
 https://flussonic.mkpnet.ru/tv-be2ba983babad866/video.m3u8
 #EXTINF:-1 tvg-logo="https://iptvx.one/picons/kinosezon.png"  group-title="Фільми | RUS" tvg-language="rus" tvg-id="KinoSezon.ru",КиноСезон
 http://stitch.teletarget.ru/vintera/movieseason/index.m3u8
 #EXTINF:-1 group-title="Фільми | RUS" tvg-language="rus" tvg-id="KinoSezon.ru",Киносезон
 https://stitch.teletarget.ru/vintera/movieseason/index.m3u8
+#EXTINF:-1 group-title="Фільми | RUS" tvg-language="rus" tvg-id="Kinosemja.ru",Киносемья
+http://tv.ttk.mx:9161
+#EXTINF:-1 group-title="Фільми | RUS" tvg-language="rus" tvg-id="Kinouzhas.ru",Киноужас
+http://tv.ttk.mx:9193
+#EXTINF:-1 group-title="Фільми | RUS" tvg-language="rus" tvg-id="KinoHit.ru",Кинохит
+http://tv.ttk.mx:9163
 #EXTINF:-1 group-title="Фільми | RUS" tvg-language="rus" tvg-id="KinoHit.ru",КиноХит
 https://flussonic.mkpnet.ru/tv-513b9c22f4277475/video.m3u8
 #EXTINF:-1 tvg-logo="https://images.live.vkvideo.ru/user/34036642/avatar?change_time=1780923320&croped=1&mh=140&mw=140" group-title="Фільми | RUS" tvg-language="rus" tvg-id="OnlineCinema.410a3ba15c09",Кладовая Фильмов
@@ -1089,12 +1145,14 @@ https://kinowalk.hopto.org/cmexye4ku_live
 http://kinowalk.hopto.org/cmexye4ku_live
 #EXTINF:-1 tvg-logo="https://iptvx.one/picons/mosfilm.png"  group-title="Фільми | RUS" tvg-language="rus" tvg-id="MosfilmGoldCollection.ru",Мосфильм. Золотая коллекция
 http://178.134.1.158:8081/mosfilm/index.m3u8
+#EXTINF:-1 group-title="Фільми | RUS" tvg-language="rus" tvg-id="MosfilmGoldCollection.ru",Мосфильм. Золотая коллекция
+http://tv.ttk.mx:9169
+#EXTINF:-1 group-title="Фільми | RUS" tvg-language="rus" tvg-id="Muzhskoekino.ru",Мужское Кино HD
+http://tv.ttk.mx:9165
 #EXTINF:-1 group-title="Фільми | RUS" tvg-language="rus" tvg-id="Muzhskoy.ru",Мужской
 https://flussonic.mkpnet.ru/tv-55c94e838b306657/video.m3u8
 #EXTINF:-1 tvg-logo="https://images.live.vkvideo.ru/user/20495921/avatar?change_time=1742225886&croped=1&mh=140&mw=140" group-title="Фільми | RUS" tvg-language="rus" tvg-id="OnlineCinema.721047c18907",Мы из 90-х
 http://kinowalk.hopto.org/miiz90x_live
-#EXTINF:-1 group-title="Фільми | RUS" tvg-language="rus" tvg-id="OnlineCinema.721047c18907",Мы из 90-х
-https://kinowalk.hopto.org/miiz90x_live
 #EXTINF:-1 tvg-logo="https://kinowalk.hopto.org/web/image/203/128x128?unique=2026-02-24%2017:40:47.422997&access_token=0b4aaf86-06ac-49d3-832e-1f54409ec935" group-title="Фільми | RUS" tvg-language="rus" tvg-id="OnlineCinema.3e62997110e0",Назад в СССР
 http://kinowalk.hopto.org/backtotheussr_live
 #EXTINF:-1 group-title="Фільми | RUS" tvg-language="rus" tvg-id="OnlineCinema.3e62997110e0",Назад в СССР
@@ -1106,19 +1164,33 @@ http://kinowalk.hopto.org/perviryad_live
 #EXTINF:-1 group-title="Фільми | RUS" tvg-language="rus" tvg-id="OnlineCinema.cb851674a6b0",Первый ряд
 https://kinowalk.hopto.org/perviryad_live
 #EXTINF:-1 group-title="Фільми | RUS" tvg-language="rus" tvg-id="RusskiyBestseller.ru",Русский бестселлер
+http://tv.ttk.mx:9043
+#EXTINF:-1 group-title="Фільми | RUS" tvg-language="rus" tvg-id="RusskiyBestseller.ru",Русский бестселлер
 https://flussonic.mkpnet.ru/tv-ccf8c891702508a7/video.m3u8
 #EXTINF:-1 group-title="Фільми | RUS" tvg-language="rus" tvg-id="RusskiyDetektiv.ru",Русский детектив
+http://tv.ttk.mx:9051
+#EXTINF:-1 group-title="Фільми | RUS" tvg-language="rus" tvg-id="RusskiyDetektiv.ru",Русский детектив
 https://flussonic.mkpnet.ru/tv-2997fed720614567/video.m3u8
+#EXTINF:-1 group-title="Фільми | RUS" tvg-language="rus" tvg-id="RusskiyIllusion.ru",Русский иллюзион
+http://tv.ttk.mx:9027
 #EXTINF:-1 group-title="Фільми | RUS" tvg-language="rus" tvg-id="Russkiyroman.ru",Русский Роман
 http://vod.tuva.ru/rusroman/index.m3u8
 #EXTINF:-1 group-title="Фільми | RUS" tvg-language="rus" tvg-id="Russkiyroman.ru",Русский роман
 https://flussonic.mkpnet.ru/tv-c90a71c34cc779ac/video.m3u8
 #EXTINF:-1 tvg-logo="https://naggdd.github.io/iptv/logos/ru_roman.png" group-title="Фільми | RUS" tvg-language="rus" tvg-id="Russkiyroman.ru",Русский роман (3)
 https://vod.tuva.ru/rusroman/index.m3u8
+#EXTINF:-1 group-title="Фільми | RUS" tvg-language="rus" tvg-id="Russkiyroman.ru",Русский роман HD
+http://tv.ttk.mx:9085
 #EXTINF:-1 group-title="Фільми | RUS" tvg-language="rus" tvg-id="SovetskoeKino.ru",Советское кино
 http://stitch.teletarget.ru/vintera/sovietmovie/index.m3u8
 #EXTINF:-1 tvg-logo="https://kinowalk.hopto.org/web/image/339/128x128?unique=2026-07-25%2013:22:03.284209&access_token=4fce0ff3-0f3c-4456-86cd-bdafdff6f683" group-title="Фільми | RUS" tvg-language="rus" tvg-id="OnlineCinema.4066db528697",Фильмоскоп
 http://kinowalk.hopto.org/filmscope_live
+#EXTINF:-1 tvg-logo="https://images.live.vkvideo.ru/user/20745126/avatar?change_time=1746520742&croped=1&mh=140&mw=140" group-title="Фільми | RUS" tvg-language="rus" tvg-id="OnlineCinema.deca7823c507",Эквилибриум
+http://kinowalk.hopto.org/equilibrium_live
+#EXTINF:-1 group-title="Фільми | RUS" tvg-language="rus" tvg-id="OnlineCinema.deca7823c507",Эквилибриум
+https://kinowalk.hopto.org/equilibrium_live
+#EXTINF:-1 tvg-logo="https://kinowalk.hopto.org/web/image/202/128x128?unique=2026-02-21%2020:44:21.583209&access_token=1895e10c-b884-45cf-b1e3-6e4d66617d8c" group-title="Фільми | RUS" tvg-language="rus" tvg-id="OnlineCinema.6ec3dd850a77",Эра VHS
+http://kinowalk.hopto.org/vhs90s_live
 #EXTINF:-1 group-title="RU",Астрахань 2
 http://dvr.astrakhan.ru/kuli-46-hd-1/index.m3u8
 #EXTINF:-1 group-title="RU",Астрахань 8
@@ -1139,6 +1211,8 @@ https://live.katun24.ru:8082/port_ptz/index.m3u8
 https://live.katun24.ru:8082/belokyr_cerkovka/tracks-v1/mono.m3u8
 #EXTINF:-1 group-title="RU",Великие Луки - Вечный огонь
 https://video.iluki.ru/VLK-MAT-1-PUB-4/index.m3u8
+#EXTINF:-1 group-title="RU",Великие Луки - Вечный огонь 2
+https://video.iluki.ru/VLK-MAT-1-PUB-1/index.m3u8
 #EXTINF:-1 group-title="RU",Великие Луки - Невель 1
 http://video.iluki.ru:8080/NVL-KOM-13-OUT-1/index.m3u8
 #EXTINF:-1 group-title="RU",Великие Луки - Невель 2
@@ -1213,6 +1287,8 @@ http://cam.indikom.ru/40/hls/stream.m3u8
 http://cam.indikom.ru/53/hls/stream.m3u8
 #EXTINF:-1 group-title="RU",Назарово 1
 http://cam.sibmf.ru:8081/hls/123684/1157313fa8717cdda7cb/playlist.m3u8
+#EXTINF:-1 group-title="RU",Назарово 2
+http://cam.sibmf.ru:8081/hls/122754/1d882e4eef0d5b7dad13/playlist.m3u8
 #EXTINF:-1 group-title="RU",Озерск 1
 http://ozersk.fpst.ru:8081/hls/304/8abdd0be5d6d7c9e25ba/playlist.m3u8
 #EXTINF:-1 group-title="RU",Озерск 3
@@ -1297,10 +1373,14 @@ https://bsttv.bonus-tv.ru/cdn/bst/playlist.m3u8
 http://english-livetx.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802_hd.m3u8
 #EXTINF:-1 group-title="RU",Magnat
 http://s1.tv-nano.com/Magnat_HD_5119705/video.m3u8
+#EXTINF:-1 group-title="RU",Music Box Russia
+http://hls.peers.tv/streaming/musboxru/126/vh1w/playlist.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhdWQiOiJhY2Nlc3MiLCJleHAiOjE3Njg1OTMzMjAsImlhdCI6MTc2ODUwNjkyMCwiY2lkIjo2LCJ1aWQiOjk4OTc0NTg5OCwicmVnIjpmYWxzZSwiaXAiOjM1ODU1NTM4NTcsImFkdWx0IjpmYWxzZX0.3RsypXinlGbYQcyvJumh4v5HdTO9IE3YYDnT3XxDGZ8&offset=10
 #EXTINF:-1 group-title="RU",Muzyka Kino International
 http://kino-1.catcast.tv/content/37739/index.m3u8
 #EXTINF:-1 group-title="RU",Nauka
 http://vod.tuva.ru/nauka2/index.m3u8
+#EXTINF:-1 group-title="RU",NTV (Russia) HD (1080p)
+https://bl.rutube.ru/livestream/c37cd74192c6bc3d6cd6077c0c4fd686/index.m3u8?e=2077050299&s=HSWg81JrQ3OqmwuWkEIDAQ&scheme=https
 #EXTINF:-1 group-title="RU",Russia-1 HD (1080p)
 https://stream.smotrim.ru/hls2/russia_hd/playlist_6.m3u8
 #EXTINF:-1 group-title="RU",Russia-K HD (1080p)
@@ -1311,6 +1391,8 @@ http://bsttv.bonus-tv.ru/cdn/salyam/playlist.m3u8
 http://serv30.vintera.tv:8081/shoppinglive/shoppinglive_stream/playlist.m3u8
 #EXTINF:-1 group-title="RU",Smotrim 100% Prazdnik (720p)
 https://stream.smotrim.ru/hls/fasttv04/playlist_3.m3u8
+#EXTINF:-1 group-title="RU",Song TV Russia
+http://hls.peers.tv/streaming/songtv_russia/126/copy/playlist.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhdWQiOiJhY2Nlc3MiLCJleHAiOjE3Njg1OTMzMjAsImlhdCI6MTc2ODUwNjkyMCwiY2lkIjo2LCJ1aWQiOjk4OTc0NTg5OCwicmVnIjpmYWxzZSwiaXAiOjM1ODU1NTM4NTcsImFkdWx0IjpmYWxzZX0.3RsypXinlGbYQcyvJumh4v5HdTO9IE3YYDnT3XxDGZ8&offset=10
 #EXTINF:-1 group-title="RU",Spas (576p)
 https://tvspas.mediacdn.ru/cdn/spas/playlist.m3u8
 #EXTINF:-1 group-title="RU",STS (576p)
@@ -1999,7 +2081,7 @@ http://iptv.prosto.tv:7000/ch322/video.m3u8
 http://iptv.prosto.tv:7000/ch323/video.m3u8
 #EXTINF:-1,RecreatiON
 http://iptv.prosto.tv:7000/ch324/video.m3u8
-#EXTINF:-1,🚦❄️22.12.2026|06-25|👍iptv.org.ua|tva.org.ua|tva.in.ua|fas-tv.com|mater.com.ua💰
+#EXTINF:-1,🚦❄️24.12.2026|11-05|👍iptv.org.ua|tva.org.ua|tva.in.ua|fas-tv.com|mater.com.ua💰
 https://tgn.bozztv.com/betterlife/betternature/betternature/index.m3u8
 #EXTINF:-1 tvg-logo="http://ottpink.network/picons/suspilne-pershy_165x165.png", Суспільне Перший (T2) (UA)
 http://portal.ott.pink/C5UK_SyspilnePershiyT2/index.m3u8?token=B0B73593320445A22451378DF37B3E76
@@ -2119,6 +2201,8 @@ https://live.uspeh.my/9324/video.m3u8?token=JNbLLwxquHVfzGHP
 https://live.uspeh.my/9325/video.m3u8?token=JNbLLwxquHVfzGHP
 #EXTINF:-1 tvg-id="К2 HD UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%9A2.png" catchup-days="0", К2 HD UA
 https://live.uspeh.my/9326/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:-1 tvg-id="Zoom HD UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/Zoom%20HD.png" catchup-days="0", Zoom HD UA
+https://live.uspeh.my/9332/video.m3u8?token=JNbLLwxquHVfzGHP
 #EXTINF:-1 tvg-id="Рада HD UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%A0%D0%B0%D0%B4%D0%B0%20HD.png" catchup-days="0", Рада HD UA
 https://live.uspeh.my/8347/video.m3u8?token=JNbLLwxquHVfzGHP
 #EXTINF:-1 tvg-id="СТБ HD UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%A1%D0%A2%D0%91%20HD.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8090/video-${start}-${duration}.m3u8?token=JNbLLwxquHVfzGHP" timeshift="7", ТБ HD UA
@@ -2137,12 +2221,20 @@ https://live.uspeh.my/8314/video.m3u8?token=JNbLLwxquHVfzGHP
 https://live.uspeh.my/8816/video.m3u8?token=JNbLLwxquHVfzGHP
 #EXTINF:-1 tvg-id="Суспільне Спорт HD UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%A1%D1%83%D1%81%D0%BF%D1%96%D0%BB%D1%8C%D0%BD%D0%B5%20%D0%A1%D0%BF%D0%BE%D1%80%D1%82%20HD.png" catchup-days="0", Суспільне Спорт HD UA
 https://live.uspeh.my/8828/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:-1 tvg-id="Setanta Sports HD UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/Setanta%20Sports+%20HD.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8382/video-${start}-${duration}.m3u8?token=JNbLLwxquHVfzGHP" timeshift="7", Setanta Sports HD UA
+https://live.uspeh.my/8382/video.m3u8?token=JNbLLwxquHVfzGHP
 #EXTINF:-1 tvg-id="Setanta Sports + HD UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/Setanta%20Sports%20Ukraine%20HD.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8329/video-${start}-${duration}.m3u8?token=JNbLLwxquHVfzGHP" timeshift="7", Setanta Sports + HD UA
 https://live.uspeh.my/8329/video.m3u8?token=JNbLLwxquHVfzGHP
 #EXTINF:-1 tvg-id="Sport 1 UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%A1%D0%BF%D0%BE%D1%80%D1%82-1%20UA.png" catchup-days="0", Sport 1 UA
 https://live.uspeh.my/8234/video.m3u8?token=JNbLLwxquHVfzGHP
 #EXTINF:-1 tvg-id="Sport 2 UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%A1%D0%BF%D0%BE%D1%80%D1%82-2%20UA.png" catchup-days="0", Sport 2 UA
 https://live.uspeh.my/8235/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="1plus1" tvg-name="1+1 Марафон",1+1 Марафон
+http://138.201.201.47//playlist.php?id=1plus1
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="1plus1-hd" tvg-name="1+1 Марафон HD",1+1 Марафон HD
+http://138.201.201.47//playlist.php?id=1plus1-hd
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="1plus1_international" tvg-name="1+1 International",1+1 International
+http://138.201.201.47//playlist.php?id=1plus1_international
 #EXTINF:-1 group-title="ТЕСТ-05-12",1+1 Ukraine HD
 http://194.213.121.1:4321/udp/228.0.0.212:1234
 #EXTINF:-1 group-title="ТЕСТ-05-12",2+2 HD
@@ -2315,16 +2407,10 @@ http://vod.tuva.ru/kinotv/index.m3u8
 http://vod.tuva.ru/nst/index.m3u8
 #EXTINF:-1 group-title="Кинозалы 🍿 (VPN)" tvg-logo="http://kinowalk.hopto.org/static-content/logo/367?unique=2026-08-20+21%3A26%3A12.233828&access_token=5eb8ee8a-8a44-4763-9f55-bfe6cdb9dae0",KinoMix Юрич 2
 http://kinowalk.hopto.org/dak3767_live
-#EXTINF:-1 group-title="Кинозалы 🍿 (VPN)" tvg-logo="http://kinowalk.hopto.org/static-content/logo/170?unique=2026-02-20+01%3A57%3A49.533570&access_token=d1125d21-53c0-4f17-88e7-9176f005aa22",Тоха Стрим
-http://kinowalk.hopto.org/toxa_stream_live
+#EXTINF:-1 group-title="Кинозалы 🍿 (VPN)" tvg-logo="http://kinowalk.hopto.org/static-content/logo/131?unique=2026-04-18+14%3A59%3A01.656696&access_token=68e10dfb-bb95-4c50-ad98-3489a187164a",фильмы для вас
+http://kinowalk.hopto.org/maldrvsetv_live
 #EXTINF:-1 group-title="Кинозалы 🍿 (VPN)" tvg-logo="http://kinowalk.hopto.org/static-content/logo/183?unique=2026-02-20+01%3A57%3A49.533570&access_token=249247f2-4795-4e40-a83e-519f98197f51",Игрун 1997
 http://kinowalk.hopto.org/igrun1997_live
-#EXTINF:-1 group-title="Кинозалы 🍿 (VPN)" tvg-logo="http://kinowalk.hopto.org/static-content/logo/191?unique=2026-02-20+01%3A57%3A49.533570&access_token=02f463cf-9657-42e0-b756-f22e240371be",ОсторожноМодерн2
-http://kinowalk.hopto.org/ostorozhnomodern2_live
-#EXTINF:-1 group-title="Кинозалы 🍿 (VPN)" tvg-logo="http://kinowalk.hopto.org/static-content/logo/206?unique=2026-02-24+17%3A40%3A47.422997&access_token=57151376-0a1e-4bbb-958e-3fc45e2f2b28",У КРАЯ БЕЗДНЫ
-http://kinowalk.hopto.org/ddator_live
-#EXTINF:-1 group-title="Кинозалы 🍿 (VPN)" tvg-logo="http://kinowalk.hopto.org/static-content/logo/276?unique=2026-04-19+06%3A56%3A07.841404&access_token=f18173b3-667d-4ffc-9ead-313f66f6d11b",MилаШ
-http://kinowalk.hopto.org/milah_live
 #EXTINF:-1 group-title="Кинозалы 🍿 (VPN)" tvg-logo="http://kinowalk.hopto.org/static-content/logo/312?unique=2026-06-15+10%3A11%3A36.264054&access_token=effa622b-b844-48ae-9516-9528a9f1410c",NeoVision TV
 http://kinowalk.hopto.org/neovisiontv_live
 #EXTINF:-1 group-title="Кинозалы 🍿 (VPN)" tvg-logo="http://kinowalk.hopto.org/static-content/logo/320?unique=2026-06-25+10%3A27%3A19.568369&access_token=a1dc2036-1032-4c19-ae54-0f8cedab33b1",RE_BOOT
@@ -2335,6 +2421,10 @@ http://kinowalk.hopto.org/witch_live
 http://kinowalk.hopto.org/moviebytes_live
 #EXTINF:-1 group-title="Кинозалы 🍿 (VPN)" tvg-logo="http://kinowalk.hopto.org/static-content/logo/391?unique=2026-09-08+04%3A59%3A08.262286&access_token=e549c1e3-9b47-40ac-90d5-6fd535bbe0ec",VHS store
 http://kinowalk.hopto.org/channel36774366_live
+#EXTINF:-1 group-title="Кинозалы 🍿 (VPN)" tvg-logo="http://kinowalk.hopto.org/static-content/logo/228?unique=2026-02-26+21%3A02%3A41.011694&access_token=aa5cad91-128d-4187-8055-0f170c7c99e0",АPRICUS live
+http://kinowalk.hopto.org/apricus_live
+#EXTINF:-1 group-title="Кинозалы 🍿 (VPN)" tvg-logo="http://kinowalk.hopto.org/static-content/logo/268?unique=2026-04-18+15%3A04%3A59.116434&access_token=8ff60785-7597-4b0f-b23e-e69f60a328af",Дикарка
+http://kinowalk.hopto.org/dikarka_live
 #EXTINF:-1 group-title="Кинозалы 🍿 (VPN)" tvg-logo="http://kinowalk.hopto.org/static-content/logo/309?unique=2026-06-15+09%3A50%3A55.914779&access_token=21d8b6b2-8d4a-4c4e-9520-e3e8199f4677",MetalAlex
 http://kinowalk.hopto.org/metalalex_live
 #EXTINF:-1 group-title="Кинозалы 🍿 (VPN)" tvg-logo="http://kinowalk.hopto.org/static-content/logo/363?unique=2026-08-18+07%3A20%3A13.536964&access_token=35a15753-cc7e-4388-b0fb-13285d78a8e6",VB-All-In-One
@@ -2353,8 +2443,6 @@ http://kinowalk.hopto.org/soloink_live
 https://hostrec.ru/live/wic2AtEFCLwsZcUkAgtZcjlYgjc.m3u8
 #EXTINF:-1 group-title="Кинозалы 🍿 (VPN)" tvg-logo="http://kinowalk.hopto.org/static-content/logo/148?unique=2026-02-20+01%3A57%3A49.533570&access_token=1f146571-2fd6-44f5-9534-64f2c358fc2a",Канал Disney Онлайн
 http://kinowalk.hopto.org/kanaldisneyonline_live
-#EXTINF:-1 group-title="Кинозалы 🍿 (VPN)" tvg-logo="http://kinowalk.hopto.org/static-content/logo/190?unique=2026-02-20+01%3A57%3A49.533570&access_token=eba28ca5-036f-4ab2-ac1d-7509d56d18b6",FoxKids-Remastered
-http://kinowalk.hopto.org/foxkids_remastered_live
 #EXTINF:-1 group-title="Кинозалы 🍿 (VPN)" tvg-logo="http://kinowalk.hopto.org/static-content/logo/341?unique=2026-07-28+12%3A05%3A20.347774&access_token=5fa38c99-16ab-4396-af71-4c31e9a03afb",TopMoment TV
 http://kinowalk.hopto.org/topmoment_live
 #EXTINF:-1 group-title="Кинозалы 🍿 (VPN)" tvg-logo="http://kinowalk.hopto.org/static-content/logo/362?unique=2026-08-18+06%3A06%3A40.073859&access_token=975d1554-c87e-42f0-94dd-20a5867139f1",Мультфильмы VHS
@@ -2367,6 +2455,8 @@ http://kinowalk.hopto.org/retromus_live
 http://kinowalk.hopto.org/sansey_ru_live
 #EXTINF:-1 group-title="Кинозалы 🍿 (VPN)" tvg-logo="http://kinowalk.hopto.org/static-content/logo/344?unique=2026-07-28+12%3A08%3A53.376419&access_token=2b06a826-73eb-4ef0-ae60-ce714a327e16",CZM Music
 http://kinowalk.hopto.org/czmmusic_live
+#EXTINF:-1 group-title="Кинозалы 🍿 (VPN)" tvg-logo="http://kinowalk.hopto.org/static-content/logo/345?unique=2026-07-28+12%3A09%3A41.172468&access_token=a72f88b9-f2eb-45d2-ad31-617386c08484",NZTV
+http://kinowalk.hopto.org/nztv_live
 #EXTINF:-1 group-title="Кинозалы 🍿 (VPN)" tvg-logo="http://kinowalk.hopto.org/static-content/logo/360?unique=2026-08-17+19%3A25%3A23.235022&access_token=1b8ca5d4-8179-43aa-88e1-736d7d141bc9",VB_EDH90sandDH90s
 http://kinowalk.hopto.org/vb_edh90sanddh90s_live
 #EXTINF:-1 group-title="Кинозалы 🍿 (VPN)" tvg-logo="http://kinowalk.hopto.org/static-content/logo/366?unique=2026-08-18+20%3A53%3A33.152019&access_token=ab8049e5-d7f3-404c-8c36-3d85b5f1869e",VBRusDancePops80-90
@@ -2379,6 +2469,10 @@ http://kinowalk.hopto.org/bstmsc_live
 http://kinowalk.hopto.org/umelyiretro_live
 #EXTINF:-1 group-title="KINO+📺",viju TV1000 action
 http://178.134.1.158:8081/tv1000action/index.m3u8?token=tva.in.ua
+#EXTINF:-1 group-title="KINO+📺",Scream HD
+http://88.218.242.237:8001/Scream_HD
+#EXTINF:-1 group-title="KINO+📺",Detective Jam HD
+http://88.218.242.237:8001/DetectiveJam_HD
 #EXTINF:-1 group-title="KINO+📺",Hollywood
 http://212.42.102.51:802/play/hollywood
 #EXTINF:-1 group-title="KINO+📺",ТВ|21
@@ -2523,6 +2617,10 @@ http://185.121.1.163:8083/Mosfilm/index.m3u8
 http://185.121.1.163:8083/Kineko/index.m3u8
 #EXTINF:-1 group-title="Tест-17-08",Navo
 http://185.121.1.163:8083/Navo/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-04-11",vijuTV1000
+http://85.117.37.43/vijuTV1000/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-04-11",amedia1
+http://85.117.61.84/amedia1/index.m3u8
 #EXTINF:-1 group-title="ТЕСТ-04-11",amedia2
 http://85.117.61.84/amedia2/index.m3u8
 #EXTINF:-1 group-title="ТЕСТ-04-11",black
@@ -2537,6 +2635,8 @@ http://85.117.61.84/mirseriala/index.m3u8
 http://85.117.61.84/mosfilm/index.m3u8
 #EXTINF:-1 group-title="ТЕСТ-04-11",oxotaribalka
 http://85.117.61.84/oxotaribalka/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-04-11",karusel
+http://85.117.37.43/karusel/index.m3u8
 #EXTINF:-1 group-title="ТЕСТ-04-11",piatnica
 http://85.117.61.84/piatnica/index.m3u8
 #EXTINF:-1 group-title="ТЕСТ-04-11",planeta
@@ -2561,6 +2661,8 @@ http://85.117.61.84/mult/index.m3u8
 http://85.117.61.84/zoo/index.m3u8
 #EXTINF:-1 group-title="ТЕСТ-04-11",dw EN
 http://85.117.37.43/dw/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-04-11",Euronews EN
+http://85.117.37.43/Euronews/index.m3u8
 #EXTINF:-1 group-title="ТЕСТ-04-11",eurosport1 EN
 http://85.117.37.43/eurosport1/index.m3u8
 #EXTINF:-1 group-title="ТЕСТ-04-11",imedi GEO
@@ -2593,6 +2695,8 @@ https://v0.trm.md/static/streaming-playlists/hls/9b79338b-1870-4cd7-91d4-0f6ce5c
 http://91.235.165.117:8002/play/a070/index.m3u8
 #EXTINF:-1 group-title="Узбекистан (🇺🇿)",ITV Cinema
 https://iptv.itv.uz/hls/live/t/Yv8TO7PtCQ-DJIbxOr9N_g/e/1799038269/4000/index.m3u8
+#EXTINF:-1 group-title="Узбекистан (🇺🇿)",ITV Music
+https://iptv.itv.uz/hls/live/t/iR8iDnzqJIQrEetuXnP3iA/e/1799038327/4001/index.m3u8
 #EXTINF:-1 group-title="Азербайджан 🇦🇿",Al Zahra TV
 http://live.al-zahratv.com/live/playlist.m3u8
 #EXTINF:-1 group-title="Азербайджан 🇦🇿",STAR TV
@@ -2607,6 +2711,8 @@ http://85.132.78.122:8050/hls/stream/index.m3u8
 http://45.11.139.43:8555/geghama/index.m3u8
 #EXTINF:-1 tvg-id="AM: Armount TV" tvg-logo="https://cdn.epg.one/img2/5941.png" group-title="Армения 🇦🇲",Արմաունթ TV
 https://us1.ottstream.live:17071/C352/index.m3u8?token=GGfkFV4$TXeZjt3i
+#EXTINF:-1 tvg-id="" tvg-logo="https://mytv.do.am/logo/deltatravel.png" group-title="Армения 🇦🇲",Delta Travel
+http://185.177.104.228:8597/Delta-Travel_HD(+0)/index.m3u8
 #EXTINF:-1 tvg-id="AM: ATV Fitness" tvg-logo="https://mytv.do.am/logo/fitnes.png" group-title="Армения 🇦🇲",Ֆիթնես TV
 http://45.11.139.43:8555/fitnes/index.m3u8
 #EXTINF:-1 group-title="Армения 🇦🇲" tvg-logo="https://i.ibb.co/Y7Rxs9J/SGN-03-22-2022-1647976102720.png",Շանթ
@@ -2807,6 +2913,8 @@ http://wms.shared.streamshow.it:80/canale51/canale51/playlist.m3u8
 https://59d7d6f47d7fc.streamlock.net/canale51/canale51/playlist.m3u8
 #EXTINF:-1 group-title="Турция 🇹🇷",Briç ve Satranç TV
 http://139.162.182.79/live/test/index.m3u8
+#EXTINF:-1 group-title="Турция 🇹🇷",Finest TV
+http://media.finest.tv/hls/live.m3u8
 #EXTINF:-1 group-title="Турция 🇹🇷",MC EU TV
 https://rrr.sz.xlcdn.com/?account=mceutv&file=mc2&type=live&service=wowza&protocol=https&output=playlist.m3u8
 #EXTINF:-1 group-title="Турция 🇹🇷",Euro HD
@@ -3109,14 +3217,10 @@ http://185.249.173.133:3333/play/a0as/index.m3u8
 http://185.249.173.133:3333/play/a0c0/index.m3u8
 #EXTINF:-1 group-title="ТЕСТ-19-12",QAZSPORT HD
 http://185.249.173.133:3333/play/a03j/index.m3u8
-#EXTINF:-1 group-title="TEST-29",detective_lam_hd HD
-http://88.218.242.237:8001/DetectiveJam_HD
 #EXTINF:-1 group-title="TEST-29",explorers_hd HD
 http://88.218.242.237:8001/The_Explorers_HD
 #EXTINF:-1 group-title="TEST-29",magnat HD
 http://88.218.242.237:8001/Magnat_HD
-#EXTINF:-1 group-title="TEST-29",Scream HD
-http://88.218.242.237:8001/Scream_HD
 #EXTINF:-1 group-title="TEST-29",Еда
 http://88.218.242.237:8001/eda
 #EXTINF:-1 group-title="TEST-29",romance_hd HD
@@ -3227,6 +3331,8 @@ https://live.antenna-tv.com/detektivy/index.m3u8
 https://live.antenna-tv.com/detskoe/index.m3u8
 #EXTINF:-1 tvg-id="AntennaFamily.ru" tvg-name="ANTENNA Для всей семьи" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/dlya-semi/picon.png" group-title="ANTENNA (VPN)",ANTENNA Для всей семьи
 https://live.antenna-tv.com/dlya-semi/index.m3u8
+#EXTINF:-1 tvg-id="AntennaEpos.ru" tvg-name="ANTENNA Эпосы и легенды" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/epos/picon.png" group-title="ANTENNA (VPN)",ANTENNA Эпосы и легенды
+https://live.antenna-tv.com/epos/index.m3u8
 #EXTINF:-1 tvg-id="AntennaEsheSvaty.ru" tvg-name="ещё Сваты" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/eshe-svaty/picon.png" group-title="ANTENNA (VPN)",ещё Сваты
 https://live.antenna-tv.com/eshe-svaty/index.m3u8
 #EXTINF:-1 tvg-id="AntennaFantasy.ru" tvg-name="ANTENNA Фэнтези" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/fentezi/picon.png" group-title="ANTENNA (VPN)",ANTENNA Фэнтези
@@ -3309,6 +3415,8 @@ https://live.antenna-tv.com/vov/index.m3u8
 https://live.antenna-tv.com/vyzhivanie/index.m3u8
 #EXTINF:-1 tvg-id="AntennaYaponskoe.ru" tvg-name="ANTENNA Японское кино" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/yaponskoe/picon.png" group-title="ANTENNA (VPN)",ANTENNA Японское кино
 https://live.antenna-tv.com/yaponskoe/index.m3u8
+#EXTINF:-1 tvg-id="AntennaZhenskoe.ru" tvg-name="ANTENNA Женское кино" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/zhenskoe/picon.png" group-title="ANTENNA (VPN)",ANTENNA Женское кино
+https://live.antenna-tv.com/zhenskoe/index.m3u8
 #EXTINF:-1 tvg-id="AntennaAction.ru" tvg-name="ANTENNA Боевики" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/boeviki/picon.png" group-title="ANTENNA (VPN)",ANTENNA Боевики
 https://live.antenna-tv.com/boeviki/index.m3u8
 #EXTINF:-1 tvg-id="AntennaMyuzikly.ru" tvg-name="ANTENNA Мюзиклы" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/myuzikly/picon.png" group-title="ANTENNA (VPN)",ANTENNA Мюзиклы
@@ -3357,6 +3465,8 @@ https://live.antenna-tv.com/kadr-nauka/index.m3u8
 https://live.antenna-tv.com/kadr-novinki/index.m3u8
 #EXTINF:-1 tvg-id="AntennaKadrRodnoe.ru" tvg-name="КАДР Родное" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-rodnoe/picon.png" group-title="КАДР (VPN)",КАДР Родное
 https://live.antenna-tv.com/kadr-rodnoe/index.m3u8
+#EXTINF:-1 tvg-id="AntennaKadrSovetskoe.ru" tvg-name="КАДР Советское" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-sovetskoe/picon.png" group-title="КАДР (VPN)",КАДР Советское
+https://live.antenna-tv.com/kadr-sovetskoe/index.m3u8
 #EXTINF:-1 tvg-id="AntennaKadrTriller.ru" tvg-name="КАДР Триллер" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-triller/picon.png" group-title="КАДР (VPN)",КАДР Триллер
 https://live.antenna-tv.com/kadr-triller/index.m3u8
 #EXTINF:-1 tvg-id="AntennaKadrUzhasy.ru" tvg-name="КАДР Ужасы" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-uzhasy/picon.png" group-title="КАДР (VPN)",КАДР Ужасы
@@ -3375,6 +3485,8 @@ https://live.antenna-tv.com/kadr-fantastika/index.m3u8
 https://live.antenna-tv.com/kadr-priklyucheniya/index.m3u8
 #EXTINF:-1 tvg-id="AntennaKadrArthaus.ru" tvg-name="КАДР Артхаус" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-arthaus/picon.png" group-title="КАДР (VPN)",КАДР Артхаус
 https://live.antenna-tv.com/kadr-arthaus/index.m3u8
+#EXTINF:-1 tvg-id="AntennaKadrKult.ru" tvg-name="КАДР Культ" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-kult/picon.png" group-title="КАДР (VPN)",КАДР Культ
+https://live.antenna-tv.com/kadr-kult/index.m3u8
 #EXTINF:-1 tvg-id="AntennaKadrAnime.ru" tvg-name="КАДР Аниме" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-anime/picon.png" group-title="КАДР (VPN)",КАДР Аниме
 https://live.antenna-tv.com/kadr-anime/index.m3u8
 #EXTINF:-1 tvg-id="AntennaKadrBollivud.ru" tvg-name="КАДР Болливуд" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-bollivud/picon.png" group-title="КАДР (VPN)",КАДР Болливуд
@@ -3419,18 +3531,46 @@ https://kgtv.online/live/yutc/index.m3u8
 https://kgtv.online/live/vnojtz0nfd/playlist.m3u8
 #EXTINF:-1 group-title="Saima Telecom (VPN)" tvg-logo="https://res.cloudinary.com/drtfotkc8/image/upload/f_auto,q_auto/v1784480207/ge3k4tie4i65obkvmgpw.jpg",TRT Müzik
 https://kgtv.online/live/c7rd14cojp/master.m3u8
+#EXTINF:-1 group-title="Tube(VPN)",Киножелезо
+https://bl.rutube.ru/livestream/4965b7b928c4a143d708ab424be01d37/index.m3u8?s=OfV8xH1tsWAfCV1aZiCc0g&e=2097366147&scheme=https
+#EXTINF:-1 group-title="Tube(VPN)",Кинолаффка
+https://bl.rutube.ru/livestream/3b7d1499da9396462bfd17282d758d30/index.m3u8?s=1wF074zk90sqXtSCo-74ag&e=2097366147&scheme=https
+#EXTINF:-1 group-title="Tube(VPN)",Мелодрамы
+https://bl.rutube.ru/livestream/73cbe695b3c624629c2ff056e38ead75/index.m3u8?s=3H7SWVzafRiqzxuGW2-wxQ&e=2097366149&scheme=https
 #EXTINF:-1 group-title="Tube(VPN)",Дорамы
 https://bl.rutube.ru/livestream/5e3edd063411550ed6b67a8c0d7c96ea/index.m3u8?s=Uu1bGB03bvYDPTofcnthxg&e=2097366149&scheme=https
+#EXTINF:-1 group-title="Tube(VPN)",Триллеры фильмы
+https://bl.rutube.ru/livestream/f7c1387e288223779b2b53937843233a/index.m3u8?s=4G-3laoNAkMOy-tikqseOg&e=2097366149&scheme=https
+#EXTINF:-1 group-title="Tube(VPN)",Криминальные фильмы
+https://bl.rutube.ru/livestream/87d8eb5aac1c9edae08717331f2adf3a/index.m3u8?s=UXmjIMtp8d6_9F3czU1VoA&e=2097366150&scheme=https
+#EXTINF:-1 group-title="Tube(VPN)",Экшн фильмы
+https://bl.rutube.ru/livestream/1786622e52a6864eb3fd66b83733fef5/index.m3u8?s=mwlFUSg_joNmE9DfU6ZaHQ&e=2097366151&scheme=https
+#EXTINF:-1 group-title="Tube(VPN)",Комедийные фильмы
+https://bl.rutube.ru/livestream/7758ac4d77fac95e187144ee2c8b368d/index.m3u8?s=nn6eVgrCuQea01uMj5VJhg&e=2097366151&scheme=https
+#EXTINF:-1 group-title="Tube(VPN)",Приключенческие фильмы
+https://bl.rutube.ru/livestream/202d41c36b5ed9245216f5288be3a235/index.m3u8?s=gDduJUNGQKoNoxw3CJzp1g&e=2097366152&scheme=https
 #EXTINF:-1 group-title="Tube(VPN)",Турецкие фильмы
 https://bl.rutube.ru/livestream/2814e12b4ef6c528967736441c2e2803/index.m3u8?s=dAWlA92aLGgHHntzOMsIRA&e=2097366152&scheme=https
 #EXTINF:-1 group-title="Tube(VPN)",Латиноамериканские фильмы
 https://bl.rutube.ru/livestream/4d06d4d152d087f3792a5b15dc729562/index.m3u8?s=F90YpFW-pFRrQ0DOT6a1Xg&e=2097366152&scheme=https
 #EXTINF:-1 group-title="Tube(VPN)",Детективы каждый день
 https://bl.rutube.ru/livestream/e05401be60a9cc719fa7075b6e77b86d/index.m3u8?s=uzhWwQqRqLFEVBX_Lp1CaQ&e=2097366153&scheme=https
+#EXTINF:-1 group-title="Tube(VPN)",Фильмач
+https://bl.rutube.ru/livestream/300560a65014ec501a25b1f79df9ad90/index.m3u8?s=0L32GntJ_DtoD5tSnaNwlw&e=2097366153&scheme=https
+#EXTINF:-1 group-title="Tube(VPN)",Apple TV+Action Time
+https://bl.rutube.ru/livestream/74bb437ef478a52f42198c50d4241dc7/index.m3u8?s=PMHkh6o3BhBiiH_pD1kJrQ&e=2097366154&scheme=https
+#EXTINF:-1 group-title="Tube(VPN)",Драматические фильмы
+https://bl.rutube.ru/livestream/680dfe110840cf882437082b948578d6/index.m3u8?s=DKxgXVu4F2Y3yEEc3lXo6Q&e=2097366154&scheme=https
 #EXTINF:-1 group-title="Tube(VPN)",Epic Media Love
 https://bl.rutube.ru/livestream/21f3993ed8291b70208aa06c982c731f/index.m3u8?s=DWvYQ6pdF4h0SRK7DqXwow&e=2097366154&scheme=https
 #EXTINF:-1 group-title="Tube(VPN)",Epic Media Plus
 https://bl.rutube.ru/livestream/0ed0696149c131d3a7349372d730d4e6/index.m3u8?s=L3DU70H2011saJTdMrazCw&e=2097366154&scheme=https
+#EXTINF:-1 group-title="Tube(VPN)",Amazon Prime Video mans' club
+https://bl.rutube.ru/livestream/99f8f1d827641b766de62fe9023642fa/index.m3u8?s=_hgBWTC3Z_LoSXt2HRiFXg&e=2097366155&scheme=https
+#EXTINF:-1 group-title="Tube(VPN)",Властелин колец
+https://bl.rutube.ru/livestream/6f99d2a36810a41acc8f66af25441ae3/index.m3u8?s=3tdkbkT5Vj09kPK3GCy-_w&e=2097366155&scheme=https
+#EXTINF:-1 group-title="Tube(VPN)",Вселенная DC
+https://bl.rutube.ru/livestream/31cd70d4054fbbde3b169d9a6972515c/index.m3u8?s=JRcInIusHD3tXif4QRRcFQ&e=2097366156&scheme=https
 #EXTINF:-1 tvg-id="Kernel TV Бумажный дом HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/kernel_bum_dom.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/9052/video-${start}-${duration}.m3u8?token=CnzFfhGywnYLtwQr" timeshift="3", Kernel TV Бумажный дом HD
 https://live.uspeh.my/9052/video.m3u8?token=CnzFfhGywnYLtwQr
 #EXTINF:-1 tvg-id="Setanta Sports HD UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/Setanta%20Sports+%20HD.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8382/video-${start}-${duration}.m3u8?token=CnzFfhGywnYLtwQr" timeshift="7", Setanta Sports HD UA
@@ -3455,8 +3595,18 @@ https://live.uspeh.my/9222/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
 https://live.uspeh.my/8391/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
 #EXTINF:-1 tvg-id="Мосфильм. Золотая коллекция" group-title="Киноканалы-test-2"  tvg-logo="https://icon.uspeh.my/icon/%D0%9C%D0%BE%D1%81%D1%84%D0%B8%D0%BB%D1%8C%D0%BC.%20%D0%97%D0%BE%D0%BB%D0%BE%D1%82%D0%B0%D1%8F%20%D0%BA%D0%BE%D0%BB%D0%BB%D0%B5%D0%BA%D1%86%D0%B8%D1%8F%20HD.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8707/video-${start}-${duration}.m3u8?token=JNbLLwxquHVfzGHP&type=ott" timeshift="7", Мосфильм. Золотая коллекция
 https://live.uspeh.my/8707/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
+#EXTINF:-1 tvg-id="Советская киноклассика HD" group-title="Киноканалы-test-2"  tvg-logo="https://icon.uspeh.my/icon/sov.png" catchup-days="0", Советская киноклассика HD
+https://live.uspeh.my/9461/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
+#EXTINF:-1 tvg-id="Наше HD" group-title="Киноканалы-test-2"  tvg-logo="https://icon.uspeh.my/icon/%D0%9D%D0%B0%D1%88%D0%B5%20HD.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8059/video-${start}-${duration}.m3u8?token=JNbLLwxquHVfzGHP&type=ott" timeshift="7", Наше HD
+https://live.uspeh.my/8059/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
+#EXTINF:-1 tvg-id="НАШЕ НОВОЕ КИНО" group-title="Киноканалы-test-2"  tvg-logo="https://icon.uspeh.my/icon/%D0%9D%D0%B0%D1%88%D0%B5%20%D0%9D%D0%BE%D0%B2%D0%BE%D0%B5%20%D0%9A%D0%B8%D0%BD%D0%BE%20HD.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8044/video-${start}-${duration}.m3u8?token=JNbLLwxquHVfzGHP&type=ott" timeshift="7", НАШЕ НОВОЕ КИНО
+https://live.uspeh.my/8044/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
+#EXTINF:-1 tvg-id="Наше Мужское HD" group-title="Киноканалы-test-2"  tvg-logo="https://icon.uspeh.my/icon/%D0%9D%D0%B0%D1%88%D0%B5%20%D0%9C%D1%83%D0%B6%D1%81%D0%BA%D0%BE%D0%B5%20HD%20orig.png" catchup-days="0", Наше Мужское HD
+https://live.uspeh.my/8740/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
 #EXTINF:-1 tvg-id="Русский роман" group-title="Киноканалы-test-2"  tvg-logo="https://icon.uspeh.my/icon/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%D1%80%D0%BE%D0%BC%D0%B0%D0%BD%20orig.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8010/video-${start}-${duration}.m3u8?token=JNbLLwxquHVfzGHP&type=ott" timeshift="7", Русский роман
 https://live.uspeh.my/8010/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
+#EXTINF:-1 tvg-id="Русский Экстрим" group-title="Киноканалы-test-2"  tvg-logo="https://icon.uspeh.my/icon/Russian%20Extreme%20HD%20orig.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8026/video-${start}-${duration}.m3u8?token=JNbLLwxquHVfzGHP&type=ott" timeshift="7", Русский Экстрим
+https://live.uspeh.my/8026/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
 #EXTINF:-1 tvg-id="Русский Иллюзион" group-title="Киноканалы-test-2"  tvg-logo="https://icon.uspeh.my/icon/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%D0%98%D0%BB%D0%BB%D1%8E%D0%B7%D0%B8%D0%BE%D0%BD%20HD%20orig.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8132/video-${start}-${duration}.m3u8?token=JNbLLwxquHVfzGHP&type=ott" timeshift="7", Русский Иллюзион
 https://live.uspeh.my/8132/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
 #EXTINF:-1 tvg-id="Русский детектив" group-title="Киноканалы-test-2"  tvg-logo="https://icon.uspeh.my/icon/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%D0%B4%D0%B5%D1%82%D0%B5%D0%BA%D1%82%D0%B8%D0%B2%20orig.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8161/video-${start}-${duration}.m3u8?token=JNbLLwxquHVfzGHP&type=ott" timeshift="7", Русский детектив
@@ -3485,6 +3635,10 @@ https://live.uspeh.my/8357/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
 https://live.uspeh.my/8038/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
 #EXTINF:-1 tvg-id="МУЖСКОЕ КИНО" group-title="Киноканалы-test-2"  tvg-logo="https://icon.uspeh.my/icon/%D0%9C%D1%83%D0%B6%D1%81%D0%BA%D0%BE%D0%B5%20%D0%9A%D0%B8%D0%BD%D0%BE%20HD%20orig.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8070/video-${start}-${duration}.m3u8?token=JNbLLwxquHVfzGHP&type=ott" timeshift="7", МУЖСКОЕ КИНО
 https://live.uspeh.my/8070/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
+#EXTINF:-1 tvg-id="РОДНОЕ КИНО" group-title="Киноканалы-test-2"  tvg-logo="https://icon.uspeh.my/icon/%D0%A0%D0%BE%D0%B4%D0%BD%D0%BE%D0%B5%20%D0%9A%D0%B8%D0%BD%D0%BE%20orig.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8096/video-${start}-${duration}.m3u8?token=JNbLLwxquHVfzGHP&type=ott" timeshift="7", РОДНОЕ КИНО
+https://live.uspeh.my/8096/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
+#EXTINF:-1 tvg-id="Дом Кино" group-title="Киноканалы-test-2"  tvg-logo="https://icon.uspeh.my/icon/%D0%94%D0%BE%D0%BC%20%D0%9A%D0%B8%D0%BD%D0%BE%20orig.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8136/video-${start}-${duration}.m3u8?token=JNbLLwxquHVfzGHP&type=ott" timeshift="7", Дом Кино
+https://live.uspeh.my/8136/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
 #EXTINF:-1 tvg-id="Кинопоказ" group-title="Киноканалы-test-2"  tvg-logo="https://icon.uspeh.my/icon/%D0%9A%D0%B8%D0%BD%D0%BE%D0%BF%D0%BE%D0%BA%D0%B0%D0%B7%20HD%20orig.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8139/video-${start}-${duration}.m3u8?token=JNbLLwxquHVfzGHP&type=ott" timeshift="7", Кинопоказ
 https://live.uspeh.my/8139/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
 #EXTINF:-1 tvg-id="Наш Кинопоказ HD" group-title="Киноканалы-test-2"  tvg-logo="https://icon.uspeh.my/icon/%D0%9D%D0%B0%D1%88%20%D0%9A%D0%B8%D0%BD%D0%BE%D0%BF%D0%BE%D0%BA%D0%B0%D0%B7%20HD%20orig.png" catchup-days="0", Наш Кинопоказ HD
@@ -3513,6 +3667,10 @@ https://live.uspeh.my/8051/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
 https://live.uspeh.my/8168/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
 #EXTINF:-1 tvg-id="FX Life" group-title="Киноканалы-test-2"  tvg-logo="https://icon.uspeh.my/icon/Fox%20Life%20HD.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8052/video-${start}-${duration}.m3u8?token=JNbLLwxquHVfzGHP&type=ott" timeshift="7", FX Life
 https://live.uspeh.my/8052/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
+#EXTINF:-1 tvg-id="Любимое HD" group-title="Киноканалы-test-2"  tvg-logo="https://icon.uspeh.my/icon/%D0%9D%D0%B0%D1%88%D0%B5%20%D0%BB%D1%8E%D0%B1%D0%B8%D0%BC%D0%BE%D0%B5%20HD%20orig.png" catchup="default" catchup-days="14" catchup-source="https://live.uspeh.my/8310/video-${start}-${duration}.m3u8?token=JNbLLwxquHVfzGHP&type=ott" timeshift="14", Любимое HD
+https://live.uspeh.my/8310/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
+#EXTINF:-1 tvg-id="Любимое кино HD" group-title="Киноканалы-test-2"  tvg-logo="https://icon.uspeh.my/icon/%D0%9B%D1%8E%D0%B1%D0%B8%D0%BC%D0%BE%D0%B5%20%D0%9A%D0%B8%D0%BD%D0%BE%20orig.png" catchup-days="0", Любимое кино HD
+https://live.uspeh.my/8946/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
 #EXTINF:-1 tvg-id="Лавстори HD" group-title="Киноканалы-test-2"  tvg-logo="https://icon.uspeh.my/icon/%D0%9B%D0%B0%D0%B2%D1%81%D1%82%D0%BE%D1%80%D0%B8.png" catchup-days="0", Лавстори HD
 https://live.uspeh.my/8970/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
 #EXTINF:-1 tvg-id="Про Любовь HD" group-title="Киноканалы-test-2"  tvg-logo="https://icon.uspeh.my/icon/%D0%9F%D1%80%D0%BE%20%D0%9B%D1%8E%D0%B1%D0%BE%D0%B2%D1%8C%20HD%20orig.png" catchup-days="0", Про Любовь HD
@@ -3543,6 +3701,8 @@ https://live.uspeh.my/8412/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
 https://live.uspeh.my/8155/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
 #EXTINF:-1 tvg-id="AMEDIA 1" group-title="Киноканалы-test-2"  tvg-logo="https://icon.uspeh.my/icon/Amedia%201%20HD%20orig.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8035/video-${start}-${duration}.m3u8?token=JNbLLwxquHVfzGHP&type=ott" timeshift="7", AMEDIA 1
 https://live.uspeh.my/8035/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
+#EXTINF:-1 tvg-id="AMEDIA 1 HD" group-title="Киноканалы-test-2"  tvg-logo="https://icon.uspeh.my/icon/Amedia%201%20HD%20orig.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8204/video-${start}-${duration}.m3u8?token=JNbLLwxquHVfzGHP&type=ott" timeshift="7", AMEDIA 1 HD
+https://live.uspeh.my/8204/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
 #EXTINF:-1 tvg-id="AMEDIA 2 HD" group-title="Киноканалы-test-2"  tvg-logo="https://icon.uspeh.my/icon/Amedia%202%20HD.png" catchup-days="0", AMEDIA 2 HD
 https://live.uspeh.my/8927/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
 #EXTINF:-1 tvg-id="AMEDIA Premium HD" group-title="Киноканалы-test-2"  tvg-logo="https://icon.uspeh.my/icon/Amedia%20Premium%20HD%20orig.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8215/video-${start}-${duration}.m3u8?token=JNbLLwxquHVfzGHP&type=ott" timeshift="7", AMEDIA Premium HD
@@ -3571,6 +3731,8 @@ https://live.uspeh.my/8936/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
 https://live.uspeh.my/8213/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
 #EXTINF:-1 tvg-id="Комедия" group-title="Киноканалы-test-2"  tvg-logo="https://icon.uspeh.my/icon/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B0%D1%8F%20%D0%9A%D0%BE%D0%BC%D0%B5%D0%B4%D0%B8%D1%8F%20orig.png" catchup="default" catchup-days="14" catchup-source="https://live.uspeh.my/8648/video-${start}-${duration}.m3u8?token=JNbLLwxquHVfzGHP&type=ott" timeshift="14", Комедия
 https://live.uspeh.my/8648/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
+#EXTINF:-1 tvg-id="Камеди HD" group-title="Киноканалы-test-2"  tvg-logo="https://icon.uspeh.my/icon/%D0%9A%D0%B0%D0%BC%D0%B5%D0%B4%D0%B8%20HD%20orig.png" catchup-days="0", Камеди HD
+https://live.uspeh.my/8942/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
 #EXTINF:-1 tvg-id="КИНЕКО" group-title="Киноканалы-test-2"  tvg-logo="https://icon.uspeh.my/icon/%D0%9A%D0%B8%D0%BD%D0%B5%D0%BA%D0%BE%20HD.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8370/video-${start}-${duration}.m3u8?token=JNbLLwxquHVfzGHP&type=ott" timeshift="1", КИНЕКО
 https://live.uspeh.my/8370/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
 #EXTINF:-1 tvg-id="КИНЕКО HD" group-title="Киноканалы-test-2"  tvg-logo="https://icon.uspeh.my/icon/%D0%9A%D0%B8%D0%BD%D0%B5%D0%BA%D0%BE%20HD.png" catchup-days="0", КИНЕКО HD
@@ -3583,6 +3745,18 @@ https://live.uspeh.my/8148/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
 https://live.uspeh.my/8928/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
 #EXTINF:-1 tvg-id="Scream HD" group-title="Киноканалы-test-2"  tvg-logo="https://icon.uspeh.my/icon/Scream.png" catchup-days="0", Scream HD
 https://live.uspeh.my/8932/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
+#EXTINF:-1 tvg-id="Дорама HD" group-title="Киноканалы-test-2"  tvg-logo="https://icon.uspeh.my/icon/%D0%94%D0%BE%D1%80%D0%B0%D0%BC%D0%B0%20HD%20orig.png" catchup-days="0", Дорама HD
+https://live.uspeh.my/8937/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
+#EXTINF:-1 tvg-id="Блокбастер HD" group-title="Киноканалы-test-2"  tvg-logo="https://icon.uspeh.my/icon/%D0%91%D0%BB%D0%BE%D0%BA%D0%B1%D0%B0%D1%81%D1%82%D0%B5%D1%80%20HD%20orig.png" catchup-days="0", Блокбастер HD
+https://live.uspeh.my/8939/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
+#EXTINF:-1 tvg-id="Хит HD" group-title="Киноканалы-test-2"  tvg-logo="https://icon.uspeh.my/icon/%D0%A5%D0%B8%D1%82%20HD.png" catchup-days="0", Хит HD
+https://live.uspeh.my/8941/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
+#EXTINF:-1 tvg-id="Sumiko HD" group-title="Киноканалы-test-2"  tvg-logo="https://icon.uspeh.my/icon/Sumiko.png" catchup-days="0", Sumiko HD
+https://live.uspeh.my/8968/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
+#EXTINF:-1 tvg-id="Suspense HD" group-title="Киноканалы-test-2"  tvg-logo="https://icon.uspeh.my/icon/Suspense.png" catchup-days="0", Suspense HD
+https://live.uspeh.my/8971/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
+#EXTINF:-1 tvg-id="Trash HD" group-title="Киноканалы-test-2"  tvg-logo="https://icon.uspeh.my/icon/Trash%20HD.png" catchup-days="0", Trash HD
+https://live.uspeh.my/8945/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
 #EXTINF:-1 tvg-id="VHS-ка HD" group-title="Киноканалы-test-2"  tvg-logo="https://icon.uspeh.my/icon/VHS.png" catchup-days="0", VHS-ка HD
 https://live.uspeh.my/8962/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
 #EXTINF:-1 tvg-id="Plan B HD" group-title="Киноканалы-test-2"  tvg-logo="https://icon.uspeh.my/icon/Plan%20B%20HD.png" catchup-days="0", Plan B HD
@@ -3603,6 +3777,8 @@ https://live.uspeh.my/8959/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
 https://live.uspeh.my/8951/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
 #EXTINF:-1 tvg-id="CineMan Ужасы HD" group-title="Киноканалы-test-2"  tvg-logo="https://icon.uspeh.my/icon/cineman-uzhasy.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8960/video-${start}-${duration}.m3u8?token=JNbLLwxquHVfzGHP&type=ott" timeshift="1", CineMan Ужасы HD
 https://live.uspeh.my/8960/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
+#EXTINF:-1 tvg-id="CineMan Триллер HD" group-title="Киноканалы-test-2"  tvg-logo="https://icon.uspeh.my/icon/cineman-thriller.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8954/video-${start}-${duration}.m3u8?token=JNbLLwxquHVfzGHP&type=ott" timeshift="1", CineMan Триллер HD
+https://live.uspeh.my/8954/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
 #EXTINF:-1 tvg-id="CineMan Мелодрама HD" group-title="Киноканалы-test-2"  tvg-logo="https://icon.uspeh.my/icon/cineman-melodrama.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8955/video-${start}-${duration}.m3u8?token=JNbLLwxquHVfzGHP&type=ott" timeshift="1", CineMan Мелодрама HD
 https://live.uspeh.my/8955/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
 #EXTINF:-1 tvg-id="CineMan Ментовские войны HD" group-title="Киноканалы-test-2"  tvg-logo="https://icon.uspeh.my/icon/cineman-musw.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8802/video-${start}-${duration}.m3u8?token=JNbLLwxquHVfzGHP&type=ott" timeshift="1", CineMan Ментовские войны HD
@@ -3677,6 +3853,8 @@ https://live.uspeh.my/8629/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
 https://live.uspeh.my/8410/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
 #EXTINF:-1 tvg-id="MM Скорость HD" group-title="Киноканалы-test-2"  tvg-logo="https://icon.uspeh.my/icon/MM%20%D0%A1%D0%BA%D0%BE%D1%80%D0%BE%D1%81%D1%82%D1%8C%20HD.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/8916/video-${start}-${duration}.m3u8?token=JNbLLwxquHVfzGHP&type=ott" timeshift="3", MM Скорость HD
 https://live.uspeh.my/8916/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
+#EXTINF:-1 tvg-id="MM Спорт HD" group-title="Киноканалы-test-2"  tvg-logo="https://icon.uspeh.my/icon/MM%20%D0%A1%D0%BF%D0%BE%D1%80%D1%82%20HD.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8652/video-${start}-${duration}.m3u8?token=JNbLLwxquHVfzGHP&type=ott" timeshift="1", MM Спорт HD
+https://live.uspeh.my/8652/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
 #EXTINF:-1 tvg-id="MM Кунг-Фу HD" group-title="Киноканалы-test-2"  tvg-logo="https://icon.uspeh.my/icon/MM%20%D0%9A%D1%83%D0%BD%D0%B3-%D0%A4%D1%83%20HD.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8559/video-${start}-${duration}.m3u8?token=JNbLLwxquHVfzGHP&type=ott" timeshift="1", MM Кунг-Фу HD
 https://live.uspeh.my/8559/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
 #EXTINF:-1 tvg-id="MM Крутые 90-е HD" group-title="Киноканалы-test-2"  tvg-logo="https://icon.uspeh.my/icon/MM%20%D0%9A%D1%80%D1%83%D1%82%D1%8B%D0%B5%2090-%D0%B5%20HD.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8547/video-${start}-${duration}.m3u8?token=JNbLLwxquHVfzGHP&type=ott" timeshift="1", MM Крутые 90-е HD
@@ -3729,6 +3907,12 @@ https://live.uspeh.my/8637/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
 https://live.uspeh.my/8638/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
 #EXTINF:-1 tvg-id="MS YOUNG BLOOD HD" group-title="Киноканалы-test-2"  tvg-logo="https://icon.uspeh.my/icon/MS%20Young%20Blood%20HD.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/8642/video-${start}-${duration}.m3u8?token=JNbLLwxquHVfzGHP&type=ott" timeshift="3", MS YOUNG BLOOD HD
 https://live.uspeh.my/8642/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
+#EXTINF:-1 tvg-id="GoldLine Короткие истории HD" group-title="Киноканалы-test-2"  tvg-logo="https://icon.uspeh.my/icon/GL_Brief.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/8568/video-${start}-${duration}.m3u8?token=JNbLLwxquHVfzGHP&type=ott" timeshift="3", GoldLine Короткие истории HD
+https://live.uspeh.my/8568/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
+#EXTINF:-1 tvg-id="GoldLine Улика HD" group-title="Киноканалы-test-2"  tvg-logo="https://icon.uspeh.my/icon/GL_Evidence.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/8569/video-${start}-${duration}.m3u8?token=JNbLLwxquHVfzGHP&type=ott" timeshift="3", GoldLine Улика HD
+https://live.uspeh.my/8569/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
+#EXTINF:-1 tvg-id="GoldLine Голые и cмешные HD" group-title="Киноканалы-test-2"  tvg-logo="https://icon.uspeh.my/icon/GL_Naked_and_Funny.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/8570/video-${start}-${duration}.m3u8?token=JNbLLwxquHVfzGHP&type=ott" timeshift="3", GoldLine Голые и cмешные HD
+https://live.uspeh.my/8570/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
 #EXTINF:-1 tvg-id="GoldLine Сериалы HD" group-title="Киноканалы-test-2"  tvg-logo="https://icon.uspeh.my/icon/GL_Series.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/8533/video-${start}-${duration}.m3u8?token=JNbLLwxquHVfzGHP&type=ott" timeshift="3", GoldLine Сериалы HD
 https://live.uspeh.my/8533/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
 #EXTINF:-1 tvg-id="GoldLine Выживание HD" group-title="Киноканалы-test-2"  tvg-logo="https://icon.uspeh.my/icon/GL_Survival.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/8571/video-${start}-${duration}.m3u8?token=JNbLLwxquHVfzGHP&type=ott" timeshift="3", GoldLine Выживание HD
@@ -3875,6 +4059,8 @@ https://live.uspeh.my/8029/video.m3u8?token=JNbLLwxquHVfzGHP
 https://live.uspeh.my/8238/video.m3u8?token=JNbLLwxquHVfzGHP
 #EXTINF:-1 CUID="116" number="2" tvg-id="1381" tvg-name="1381" arc-timeshift="72" arc-time="72" catchup="shift" catchup-days="3" tvg-logo="https://icon.uspeh-bil.ru/icon/volley.png" group-title="Спорт",Волейбол HD
 https://live.uspeh.my/9192/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:-1 CUID="116" number="2" tvg-id="548" tvg-name="548" arc-timeshift="0" arc-time="0" catchup-days="0" tvg-logo="https://icon.uspeh-bil.ru/icon/myach.png" group-title="Спорт",МЯЧ HD
+https://live.uspeh.my/8368/video.m3u8?token=JNbLLwxquHVfzGHP
 #EXTINF:-1 CUID="116" number="2" tvg-id="547" tvg-name="547" arc-timeshift="0" arc-time="0" catchup-days="0" tvg-logo="https://icon.uspeh-bil.ru/icon/hockey_tv.png" group-title="Спорт",ХОККЕЙ ТВ HD
 https://live.uspeh.my/8367/video.m3u8?token=JNbLLwxquHVfzGHP
 #EXTINF:-1 CUID="116" number="2" tvg-id="24" tvg-name="24" arc-timeshift="168" arc-time="168" catchup="shift" catchup-days="7" tvg-logo="https://icon.uspeh-bil.ru/icon/KHL%20HD.png" group-title="Спорт",KHL
@@ -3889,8 +4075,12 @@ https://live.uspeh.my/8178/video.m3u8?token=JNbLLwxquHVfzGHP
 https://live.uspeh.my/8014/video.m3u8?token=JNbLLwxquHVfzGHP
 #EXTINF:-1 CUID="116" number="2" tvg-id="151" tvg-name="151" arc-timeshift="168" arc-time="168" catchup="shift" catchup-days="7" tvg-logo="https://icon.uspeh-bil.ru/icon/EUROSPORT%202%20HD%20SE.png" group-title="Спорт",Eurosport 2 HD
 https://live.uspeh.my/8163/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:-1 CUID="116" number="2" tvg-id="92" tvg-name="92" arc-timeshift="168" arc-time="168" catchup="shift" catchup-days="7" tvg-logo="https://icon.uspeh-bil.ru/icon/Extreme%20Sports%20orig.png" group-title="Спорт",Extreme Sports Channel
+https://live.uspeh.my/8098/video.m3u8?token=JNbLLwxquHVfzGHP
 #EXTINF:-1 CUID="116" number="2" tvg-id="860" tvg-name="860" arc-timeshift="24" arc-time="24" catchup="shift" catchup-days="1" tvg-logo="https://icon.uspeh-bil.ru/icon/BOX%20Be%20On%20Edge%20Live%203%20HD.png" group-title="Спорт",BOX Be On Edge Live 3 HD
 https://live.uspeh.my/8467/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:-1 CUID="116" number="2" tvg-id="851" tvg-name="851" arc-timeshift="24" arc-time="24" catchup="shift" catchup-days="1" tvg-logo="https://icon.uspeh-bil.ru/icon/BOX%20Sportcast%20Live%201%20HD.png" group-title="Спорт",BOX SportCast Live 1 HD
+https://live.uspeh.my/8981/video.m3u8?token=JNbLLwxquHVfzGHP
 #EXTINF:-1 CUID="116" number="2" tvg-id="853" tvg-name="853" arc-timeshift="24" arc-time="24" catchup="shift" catchup-days="1" tvg-logo="https://icon.uspeh-bil.ru/icon/BOX%20Sportcast%20Live%203%20HD.png" group-title="Спорт",BOX SportCast Live 3 HD
 https://live.uspeh.my/8451/video.m3u8?token=JNbLLwxquHVfzGHP
 #EXTINF:-1 CUID="116" number="2" tvg-id="854" tvg-name="854" arc-timeshift="24" arc-time="24" catchup="shift" catchup-days="1" tvg-logo="https://icon.uspeh-bil.ru/icon/BOX%20Sportcast%20Live%204%20HD.png" group-title="Спорт",BOX SportCast Live 4 HD
@@ -3959,6 +4149,120 @@ https://str5.tvcom.uz/185/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
 https://api.alpaca.t62a.com/hls/9104/stream0.m3u8
 #EXTINF:-1 group-title="ОБЩИЕ",Каббала
 http://edge2.uk.kab.tv/rtplive/kabtv-rus-medium.stream/playlist.m3u8
+#EXTINF:-1 group-title="Цитадель🎯VPN",ТНТ HD
+http://tv.ttk.mx:9128
+#EXTINF:-1 group-title="Цитадель🎯VPN",ТНТ
+http://tv.ttk.mx:9018
+#EXTINF:-1 group-title="Цитадель🎯VPN",ТНТ4
+http://tv.ttk.mx:9098
+#EXTINF:-1 group-title="Цитадель🎯VPN",Viasat Explore
+http://tv.ttk.mx:9184
+#EXTINF:-1 group-title="Цитадель🎯VPN",Viasat Nature
+http://tv.ttk.mx:9186
+#EXTINF:-1 group-title="Цитадель🎯VPN",Galaxy
+http://tv.ttk.mx:9071
+#EXTINF:-1 group-title="Цитадель🎯VPN",Домашние животные
+http://tv.ttk.mx:9035
+#EXTINF:-1 group-title="Цитадель🎯VPN",Большая азия
+http://tv.ttk.mx:9146
+#EXTINF:-1 group-title="Цитадель🎯VPN",Открытый мир
+http://tv.ttk.mx:9191
+#EXTINF:-1 group-title="Цитадель🎯VPN",Живая Природа HD
+http://tv.ttk.mx:9066
+#EXTINF:-1 group-title="Цитадель🎯VPN",Техно 24
+http://tv.ttk.mx:9056
+#EXTINF:-1 group-title="Цитадель🎯VPN",ТВ3
+http://tv.ttk.mx:9014
+#EXTINF:-1 group-title="Цитадель🎯VPN",Авто 24
+http://tv.ttk.mx:9031
+#EXTINF:-1 group-title="Цитадель🎯VPN",Ретро
+http://tv.ttk.mx:9032
+#EXTINF:-1 group-title="Цитадель🎯VPN",Здоровое ТВ
+http://tv.ttk.mx:9036
+#EXTINF:-1 group-title="Цитадель🎯VPN",Драйв
+http://tv.ttk.mx:9039
+#EXTINF:-1 group-title="Цитадель🎯VPN",НСТ
+http://tv.ttk.mx:9057
+#EXTINF:-1 group-title="Цитадель🎯VPN",Восток ТВ
+http://tv.ttk.mx:9064
+#EXTINF:-1 group-title="Цитадель🎯VPN",TV XXI
+http://tv.ttk.mx:9067
+#EXTINF:-1 group-title="Цитадель🎯VPN",TV1000
+http://tv.ttk.mx:9181
+#EXTINF:-1 group-title="Цитадель🎯VPN",TV1000 action
+http://tv.ttk.mx:9182
+#EXTINF:-1 group-title="Цитадель🎯VPN",СТС
+http://tv.ttk.mx:9012
+#EXTINF:-1 group-title="Цитадель🎯VPN",Домашний
+http://tv.ttk.mx:9013
+#EXTINF:-1 group-title="Цитадель🎯VPN",Пятница
+http://tv.ttk.mx:9015
+#EXTINF:-1 group-title="Цитадель🎯VPN",Зоопарк
+http://tv.ttk.mx:9029
+#EXTINF:-1 group-title="Цитадель🎯VPN",Вопросы и ответы
+http://tv.ttk.mx:9038
+#EXTINF:-1 group-title="Цитадель🎯VPN",Усадьба
+http://tv.ttk.mx:9037
+#EXTINF:-1 group-title="Цитадель🎯VPN",Экстрим
+http://tv.ttk.mx:9095
+#EXTINF:-1 group-title="Цитадель🎯VPN",Комедия
+http://tv.ttk.mx:9050
+#EXTINF:-1 group-title="Цитадель🎯VPN",Cinema
+http://tv.ttk.mx:9053
+#EXTINF:-1 group-title="Цитадель🎯VPN",Точка ТВ
+http://tv.ttk.mx:9073
+#EXTINF:-1 group-title="Цитадель🎯VPN",Бобёр
+http://tv.ttk.mx:9077
+#EXTINF:-1 group-title="Цитадель🎯VPN",Время
+http://tv.ttk.mx:9080
+#EXTINF:-1 group-title="Цитадель🎯VPN",2x2
+http://tv.ttk.mx:9099
+#EXTINF:-1 group-title="Цитадель🎯VPN",СТС Love
+http://tv.ttk.mx:9104
+#EXTINF:-1 group-title="Цитадель🎯VPN",Че
+http://tv.ttk.mx:9141
+#EXTINF:-1 group-title="Цитадель🎯VPN",Точка отрыва
+http://tv.ttk.mx:9151
+#EXTINF:-1 group-title="Цитадель🎯VPN",Amedia 1
+http://tv.ttk.mx:9155
+#EXTINF:-1 group-title="Цитадель🎯VPN",Загородная жизнь
+http://tv.ttk.mx:9157
+#EXTINF:-1 group-title="Цитадель🎯VPN",Timeless Dizi Channel
+http://tv.ttk.mx:9189
+#EXTINF:-1 group-title="Цитадель🎯VPN",Da Vinci
+http://tv.ttk.mx:9188
+#EXTINF:-1 group-title="Цитадель🎯VPN",Детский мир
+http://tv.ttk.mx:9063
+#EXTINF:-1 group-title="Цитадель🎯VPN",Ani
+http://tv.ttk.mx:9049
+#EXTINF:-1 group-title="Цитадель🎯VPN",Карусель
+http://tv.ttk.mx:9007
+#EXTINF:-1 group-title="Цитадель🎯VPN",Ностальгия
+http://tv.ttk.mx:9195
+#EXTINF:-1 group-title="Цитадель🎯VPN",viju+ Sport
+http://tv.ttk.mx:9187
+#EXTINF:-1 group-title="Цитадель🎯VPN",Матч ТВ
+http://tv.ttk.mx:9002
+#EXTINF:-1 group-title="Цитадель🎯VPN",SPORT!+ Арена
+http://tv.ttk.mx:9153
+#EXTINF:-1 group-title="Цитадель🎯VPN",SPORT!+ Страна
+http://tv.ttk.mx:9154
+#EXTINF:-1 group-title="Цитадель🎯VPN",SPORT!+ Игра
+http://tv.ttk.mx:9152
+#EXTINF:-1 group-title="Цитадель🎯VPN",SPORT!+ БОЕЦ
+http://tv.ttk.mx:9107
+#EXTINF:-1 group-title="Цитадель🎯VPN",SPORT!+ ФУТБОЛ 1 HD
+http://tv.ttk.mx:9114
+#EXTINF:-1 group-title="Цитадель🎯VPN",SPORT!+ футбол 1
+http://tv.ttk.mx:9108
+#EXTINF:-1 group-title="Цитадель🎯VPN",SPORT!+ ФУТБОЛ 2 HD
+http://tv.ttk.mx:9111
+#EXTINF:-1 group-title="Цитадель🎯VPN",SPORT!+ Футбол 3
+http://tv.ttk.mx:9112
+#EXTINF:-1 group-title="Цитадель🎯VPN",SPORT!+ ФУТБОЛ 3 HD
+http://tv.ttk.mx:9116
+#EXTINF:-1 group-title="Цитадель🎯VPN",Футбол
+http://tv.ttk.mx:9065
 #EXTINF:-1 group-title="♥18+",  18+ zamuzhnyaya_no_raskreposhchennaya
 https://video2.tizam.cc/files/2284674/zamuzhnyaya_no_raskreposhchennaya.mp4
 #EXTINF:-1 group-title="♥18+",  18+ 5_klyuchey_k_naslazhdeniyu_1
@@ -4177,8 +4481,6 @@ https://jmp2.uk/stvp-GBBC2300001X5
 https://jmp2.uk/stvp-USBD3500041ZF
 #EXTINF:-1 group-title="SAMSUNG TV PLUS",America’s Funniest Home Videos
 https://jmp2.uk/stvp-US4100039PO
-#EXTINF:-1 group-title="SAMSUNG TV PLUS",Ancient Aliens
-https://jmp2.uk/stvp-US3300010F5
 #EXTINF:-1 group-title="SAMSUNG TV PLUS",Animation+
 https://jmp2.uk/stvp-CA400003FQ
 #EXTINF:-1 group-title="SAMSUNG TV PLUS",Animation+
@@ -4329,6 +4631,8 @@ https://jmp2.uk/stvp-USBA370000104
 https://jmp2.uk/stvp-US100000704
 #EXTINF:-1 group-title="SAMSUNG TV PLUS",CBS Sports HQ
 https://jmp2.uk/stvp-USBB4800005VO
+#EXTINF:-1 group-title="SAMSUNG TV PLUS",CG MMA En Español
+https://jmp2.uk/stvp-US4600005ST
 #EXTINF:-1 group-title="SAMSUNG TV PLUS",Challenge Accepted
 https://jmp2.uk/stvp-US2100006EH
 #EXTINF:-1 group-title="SAMSUNG TV PLUS",Cheaters
@@ -4727,8 +5031,12 @@ https://jmp2.uk/stvp-GB3400003A9
 https://jmp2.uk/stvp-US2001109K
 #EXTINF:-1 group-title="SAMSUNG TV PLUS",Kitchen Nightmares
 https://jmp2.uk/stvp-USBA3000042O6
+#EXTINF:-1 group-title="SAMSUNG TV PLUS",La Fea Mas Bella
+https://jmp2.uk/stvp-US40000683A
 #EXTINF:-1 group-title="SAMSUNG TV PLUS",LADbible
 https://jmp2.uk/stvp-GB2000007ID
+#EXTINF:-1 group-title="SAMSUNG TV PLUS",Laff More
+https://jmp2.uk/stvp-US3700002P0
 #EXTINF:-1 group-title="SAMSUNG TV PLUS",Law & Crime
 https://jmp2.uk/stvp-CAAJ3400002DI
 #EXTINF:-1 group-title="SAMSUNG TV PLUS",Law & Crime
@@ -4827,6 +5135,8 @@ https://jmp2.uk/stvp-USBD17000117B
 https://jmp2.uk/stvp-US170002608
 #EXTINF:-1 group-title="SAMSUNG TV PLUS",MrBeast
 https://jmp2.uk/stvp-US310000101
+#EXTINF:-1 group-title="SAMSUNG TV PLUS",MSG SportsZone
+https://jmp2.uk/stvp-USBD300021B8
 #EXTINF:-1 group-title="SAMSUNG TV PLUS",MTV Pluto TV
 https://jmp2.uk/stvp-USBA3000093U
 #EXTINF:-1 group-title="SAMSUNG TV PLUS",Mysteries Xplored
@@ -4841,6 +5151,8 @@ https://jmp2.uk/stvp-CA2900009GM
 https://jmp2.uk/stvp-US2900008FP
 #EXTINF:-1 group-title="SAMSUNG TV PLUS",MyTime Movie Network
 https://jmp2.uk/stvp-USBC3900018K6
+#EXTINF:-1 group-title="SAMSUNG TV PLUS",N+ Univision 24/7
+https://jmp2.uk/stvp-USBD1700014QU
 #EXTINF:-1 group-title="SAMSUNG TV PLUS",Naruto
 https://jmp2.uk/stvp-US2000014IC
 #EXTINF:-1 group-title="SAMSUNG TV PLUS",NASCAR Channel
@@ -4907,8 +5219,12 @@ https://jmp2.uk/stvp-US700012OU
 https://jmp2.uk/stvp-USBC6000219D
 #EXTINF:-1 group-title="SAMSUNG TV PLUS",OuterSphere
 https://jmp2.uk/stvp-USBD1200007FE
+#EXTINF:-1 group-title="SAMSUNG TV PLUS",OUTflix Movies
+https://jmp2.uk/stvp-US8000024G
 #EXTINF:-1 group-title="SAMSUNG TV PLUS",Outside TV
 https://jmp2.uk/stvp-CAAJ2700030ON
+#EXTINF:-1 group-title="SAMSUNG TV PLUS",Outside TV
+https://jmp2.uk/stvp-USAJ3504707A
 #EXTINF:-1 group-title="SAMSUNG TV PLUS",Paramount Movie Channel
 https://jmp2.uk/stvp-USAJ26000054W
 #EXTINF:-1 group-title="SAMSUNG TV PLUS",Pawn Stars
@@ -5001,6 +5317,8 @@ https://jmp2.uk/stvp-USBD3300015BY
 https://jmp2.uk/stvp-GB1800010BQ
 #EXTINF:-1 group-title="SAMSUNG TV PLUS",Rally.TV FAST+
 https://jmp2.uk/stvp-GB51000026A
+#EXTINF:-1 group-title="SAMSUNG TV PLUS",Real America's Voice
+https://jmp2.uk/stvp-USBB1900002KF
 #EXTINF:-1 group-title="SAMSUNG TV PLUS",Reality - Rakuten TV
 https://jmp2.uk/stvp-GB2600021LP
 #EXTINF:-1 group-title="SAMSUNG TV PLUS",Red Bull TV
@@ -5169,6 +5487,8 @@ https://jmp2.uk/stvp-US4700007GV
 https://jmp2.uk/stvp-CA29000146S
 #EXTINF:-1 group-title="SAMSUNG TV PLUS",Stingray Spa
 https://jmp2.uk/stvp-CABD1200032N6
+#EXTINF:-1 group-title="SAMSUNG TV PLUS",Stingray Spa
+https://jmp2.uk/stvp-USBD3500013DG
 #EXTINF:-1 group-title="SAMSUNG TV PLUS",Stingray Today's K-Pop
 https://jmp2.uk/stvp-CABD1200034DU
 #EXTINF:-1 group-title="SAMSUNG TV PLUS",Stingray Today's K-Pop
@@ -5276,11 +5596,15 @@ https://jmp2.uk/stvp-US2900014UU
 #EXTINF:-1 group-title="SAMSUNG TV PLUS",The Judge Judy Channel
 https://jmp2.uk/stvp-US3900016OI
 #EXTINF:-1 group-title="SAMSUNG TV PLUS",The LEGO Channel
+https://jmp2.uk/stvp-GBBC4300005AL
+#EXTINF:-1 group-title="SAMSUNG TV PLUS",The LEGO Channel
 https://jmp2.uk/stvp-USBA2300001S8
 #EXTINF:-1 group-title="SAMSUNG TV PLUS",The Martha Stewart Channel
 https://jmp2.uk/stvp-US4500011SP
 #EXTINF:-1 group-title="SAMSUNG TV PLUS",The Mightiest by CTV
 https://jmp2.uk/stvp-CA1400009E5
+#EXTINF:-1 group-title="SAMSUNG TV PLUS",The NBA Channel
+https://jmp2.uk/stvp-US3600003R7
 #EXTINF:-1 group-title="SAMSUNG TV PLUS",The New Detectives
 https://jmp2.uk/stvp-USAJ3504547A
 #EXTINF:-1 group-title="SAMSUNG TV PLUS",The Osbournes
@@ -5349,6 +5673,8 @@ https://jmp2.uk/stvp-USBB3500002FL
 https://jmp2.uk/stvp-USBA300019WF
 #EXTINF:-1 group-title="SAMSUNG TV PLUS",TV One Crime & Justice
 https://jmp2.uk/stvp-US46000120T
+#EXTINF:-1 group-title="SAMSUNG TV PLUS",TV One Stars & Stories
+https://jmp2.uk/stvp-US4600011ZJ
 #EXTINF:-1 group-title="SAMSUNG TV PLUS",UEFA Champions League
 https://jmp2.uk/stvp-US1000012ML
 #EXTINF:-1 group-title="SAMSUNG TV PLUS",UFC
@@ -5387,6 +5713,8 @@ https://jmp2.uk/stvp-US400006630
 https://jmp2.uk/stvp-GBBD2300001C0
 #EXTINF:-1 group-title="SAMSUNG TV PLUS",Vevo Hip-Hop
 https://jmp2.uk/stvp-USBC3600002EK
+#EXTINF:-1 group-title="SAMSUNG TV PLUS",Vevo Latino
+https://jmp2.uk/stvp-USBC3600015GF
 #EXTINF:-1 group-title="SAMSUNG TV PLUS",Vevo Pop
 https://jmp2.uk/stvp-GBBC19000017V
 #EXTINF:-1 group-title="SAMSUNG TV PLUS",Vevo Pop
@@ -5397,6 +5725,8 @@ https://jmp2.uk/stvp-USBC3900009K5
 https://jmp2.uk/stvp-USBD3000145P
 #EXTINF:-1 group-title="SAMSUNG TV PLUS",VICE
 https://jmp2.uk/stvp-USBB1900006NY
+#EXTINF:-1 group-title="SAMSUNG TV PLUS",ViX JaJaJa
+https://jmp2.uk/stvp-USBC2100010OS
 #EXTINF:-1 group-title="SAMSUNG TV PLUS",ViX Novelas de romance
 https://jmp2.uk/stvp-USBB44000099N
 #EXTINF:-1 group-title="SAMSUNG TV PLUS",WAPA+
@@ -5491,6 +5821,8 @@ https://jmp2.uk/stvp-USAJ4300005PJ
 https://jmp2.uk/stvp-US3200012O8
 #EXTINF:-1 group-title="SAMSUNG TV PLUS",Yo! MTV
 https://jmp2.uk/stvp-US3900009ZV
+#EXTINF:-1 group-title="SAMSUNG TV PLUS",Your Sports News
+https://jmp2.uk/stvp-GB2000016YM
 #EXTINF:-1 group-title="SAMSUNG TV PLUS",Yu-Gi-Oh
 https://jmp2.uk/stvp-US1000003G8
 #EXTINF:-1 group-title="SAMSUNG TV PLUS",Z Nation
@@ -5537,8 +5869,12 @@ https://jmp2.uk/stvp-DE3400005QJ
 https://jmp2.uk/stvp-IN400056QQ
 #EXTINF:-1 group-title="SAMSUNG TV PLUS",Action Club
 https://jmp2.uk/stvp-FRBD2300001UQ
+#EXTINF:-1 group-title="SAMSUNG TV PLUS",Action Movie Channel
+https://jmp2.uk/stvp-ITBC400001LX
 #EXTINF:-1 group-title="SAMSUNG TV PLUS",ADN
 https://jmp2.uk/stvp-FRBD5100001ZA
+#EXTINF:-1 group-title="SAMSUNG TV PLUS",ADN [FR]
+https://jmp2.uk/stvp-CHBD5100001EF
 #EXTINF:-1 group-title="SAMSUNG TV PLUS",Adrenaline Movies
 https://jmp2.uk/stvp-ITBC11000050E
 #EXTINF:-1 group-title="SAMSUNG TV PLUS",AFTER FOOT TV
@@ -5677,6 +6013,8 @@ https://jmp2.uk/stvp-FRAJ3800010QO
 https://jmp2.uk/stvp-DE160000644
 #EXTINF:-1 group-title="SAMSUNG TV PLUS",Bollygold
 https://jmp2.uk/stvp-IN4000600Q
+#EXTINF:-1 group-title="SAMSUNG TV PLUS",Bon Voyage
+https://jmp2.uk/stvp-IN2400004WL
 #EXTINF:-1 group-title="SAMSUNG TV PLUS",Bons Plans et Arnaques
 https://jmp2.uk/stvp-FRBC3900003ZH
 #EXTINF:-1 group-title="SAMSUNG TV PLUS",Box Office Action
@@ -5833,8 +6171,6 @@ https://jmp2.uk/stvp-AT4500001S1
 https://jmp2.uk/stvp-DEBD1900002CB
 #EXTINF:-1 group-title="SAMSUNG TV PLUS",Crimen - Rakuten TV
 https://jmp2.uk/stvp-ES2600005G9
-#EXTINF:-1 group-title="SAMSUNG TV PLUS",Crimes Enquêtes Faits Divers
-https://jmp2.uk/stvp-FR600002ZR
 #EXTINF:-1 group-title="SAMSUNG TV PLUS",Crimify
 https://jmp2.uk/stvp-AT900003TU
 #EXTINF:-1 group-title="SAMSUNG TV PLUS",Crimify
@@ -5859,6 +6195,8 @@ https://jmp2.uk/stvp-DE2400001DK
 https://jmp2.uk/stvp-ITBD3200007SZ
 #EXTINF:-1 group-title="SAMSUNG TV PLUS",DEFA TV
 https://jmp2.uk/stvp-DEBD2700001ID
+#EXTINF:-1 group-title="SAMSUNG TV PLUS",Degrassi
+https://jmp2.uk/stvp-FRBD19000115C
 #EXTINF:-1 group-title="SAMSUNG TV PLUS",Deluxe Dance By Kontor
 https://jmp2.uk/stvp-AT23000017K
 #EXTINF:-1 group-title="SAMSUNG TV PLUS",Deluxe Dance By Kontor
@@ -5883,6 +6221,8 @@ https://jmp2.uk/stvp-ESBA1500001C4
 https://jmp2.uk/stvp-ITBA1500001R6
 #EXTINF:-1 group-title="SAMSUNG TV PLUS",DELUXE RAP
 https://jmp2.uk/stvp-ATBD3800001SY
+#EXTINF:-1 group-title="SAMSUNG TV PLUS",DELUXE RAP
+https://jmp2.uk/stvp-CHBD38000019N
 #EXTINF:-1 group-title="SAMSUNG TV PLUS",DELUXE RAP
 https://jmp2.uk/stvp-DEBD3800001QD
 #EXTINF:-1 group-title="SAMSUNG TV PLUS",Deluxe Summertime
@@ -5949,6 +6289,8 @@ https://jmp2.uk/stvp-ESBA3300029UG
 https://jmp2.uk/stvp-ESBC1400001L8
 #EXTINF:-1 group-title="SAMSUNG TV PLUS",El País
 https://jmp2.uk/stvp-ESBC39000033J
+#EXTINF:-1 group-title="SAMSUNG TV PLUS",Emotion'L
+https://jmp2.uk/stvp-FRBB340000115
 #EXTINF:-1 group-title="SAMSUNG TV PLUS",Emotion'L [FR]
 https://jmp2.uk/stvp-CHBB3400001IU
 #EXTINF:-1 group-title="SAMSUNG TV PLUS",En Familia - Rakuten TV
@@ -6075,6 +6417,8 @@ https://jmp2.uk/stvp-FR2200002HV
 https://jmp2.uk/stvp-IT2200001FW
 #EXTINF:-1 group-title="SAMSUNG TV PLUS",Foodie Hub
 https://jmp2.uk/stvp-IN460000313
+#EXTINF:-1 group-title="SAMSUNG TV PLUS",Forensic Files
+https://jmp2.uk/stvp-ES2600001MC
 #EXTINF:-1 group-title="SAMSUNG TV PLUS",FreeTV Clásico
 https://jmp2.uk/stvp-ES500008IU
 #EXTINF:-1 group-title="SAMSUNG TV PLUS",Fréquence Novelas
@@ -6323,6 +6667,8 @@ https://jmp2.uk/stvp-IN3600005NF
 https://jmp2.uk/stvp-FR200016Y5
 #EXTINF:-1 group-title="SAMSUNG TV PLUS",La Abeja Maya
 https://jmp2.uk/stvp-ESBD3200002V5
+#EXTINF:-1 group-title="SAMSUNG TV PLUS",La Fiebre del Jade
+https://jmp2.uk/stvp-ES1600002QL
 #EXTINF:-1 group-title="SAMSUNG TV PLUS",La Maison France 5
 https://jmp2.uk/stvp-FR4200001BN
 #EXTINF:-1 group-title="SAMSUNG TV PLUS",La Vie
@@ -6357,6 +6703,8 @@ https://jmp2.uk/stvp-AT3300001K9
 https://jmp2.uk/stvp-CH4600001X9
 #EXTINF:-1 group-title="SAMSUNG TV PLUS",Lindenstraße
 https://jmp2.uk/stvp-DE33000013J
+#EXTINF:-1 group-title="SAMSUNG TV PLUS",LOL España
+https://jmp2.uk/stvp-ES1600006S8
 #EXTINF:-1 group-title="SAMSUNG TV PLUS",Los asesinatos de Midsomer
 https://jmp2.uk/stvp-ES80000246
 #EXTINF:-1 group-title="SAMSUNG TV PLUS",Los Gipsy Kings - Rakuten TV
@@ -6409,6 +6757,8 @@ https://jmp2.uk/stvp-KRBC4000003J2
 https://jmp2.uk/stvp-KRBC3500019CD
 #EXTINF:-1 group-title="SAMSUNG TV PLUS",MBN 휴먼다큐 사노라면
 https://jmp2.uk/stvp-KRBC3500018J9
+#EXTINF:-1 group-title="SAMSUNG TV PLUS",Mi Casa
+https://jmp2.uk/stvp-ES4400002LI
 #EXTINF:-1 group-title="SAMSUNG TV PLUS",Midsomer Murders
 https://jmp2.uk/stvp-IN2200004MX
 #EXTINF:-1 group-title="SAMSUNG TV PLUS",Mission Intervention
@@ -6725,6 +7075,10 @@ https://jmp2.uk/stvp-FR4000003O1
 https://jmp2.uk/stvp-FR300003ZB
 #EXTINF:-1 group-title="SAMSUNG TV PLUS",RMC MYSTERE
 https://jmp2.uk/stvp-FR300006GF
+#EXTINF:-1 group-title="SAMSUNG TV PLUS",RMC Story
+https://jmp2.uk/stvp-CH500002H2
+#EXTINF:-1 group-title="SAMSUNG TV PLUS",RMC Story
+https://jmp2.uk/stvp-FRBD41000097I
 #EXTINF:-1 group-title="SAMSUNG TV PLUS",RMC TALK INFO
 https://jmp2.uk/stvp-FR300005WY
 #EXTINF:-1 group-title="SAMSUNG TV PLUS",RMC Wow
@@ -6979,6 +7333,8 @@ https://jmp2.uk/stvp-CHAJ700004GX
 https://jmp2.uk/stvp-DEAJ700004BT
 #EXTINF:-1 group-title="SAMSUNG TV PLUS",Tele.Novela
 https://jmp2.uk/stvp-FRBC14000010C
+#EXTINF:-1 group-title="SAMSUNG TV PLUS",Teletubbies
+https://jmp2.uk/stvp-IT480000143
 #EXTINF:-1 group-title="SAMSUNG TV PLUS",TeluguOne TV
 https://jmp2.uk/stvp-IN400058AF
 #EXTINF:-1 group-title="SAMSUNG TV PLUS",Tempora
@@ -7043,6 +7399,8 @@ https://jmp2.uk/stvp-DEAJ0500423A
 https://jmp2.uk/stvp-IN400059ZR
 #EXTINF:-1 group-title="SAMSUNG TV PLUS",Todo Crimen
 https://jmp2.uk/stvp-ES1600004JV
+#EXTINF:-1 group-title="SAMSUNG TV PLUS",Todo Drama
+https://jmp2.uk/stvp-ES440000327
 #EXTINF:-1 group-title="SAMSUNG TV PLUS",Todo Novelas
 https://jmp2.uk/stvp-ESBC43000013T
 #EXTINF:-1 group-title="SAMSUNG TV PLUS",Todo Pasión
@@ -7077,6 +7435,8 @@ https://jmp2.uk/stvp-KRBC3200014XZ
 https://jmp2.uk/stvp-KRBC320002200
 #EXTINF:-1 group-title="SAMSUNG TV PLUS",tvN STORY 이호선 상담소
 https://jmp2.uk/stvp-KRBD3100002JL
+#EXTINF:-1 group-title="SAMSUNG TV PLUS",tvN 견우와 선녀
+https://jmp2.uk/stvp-KRBC800013YF
 #EXTINF:-1 group-title="SAMSUNG TV PLUS",tvN 놀라운 토요일 하이라이트
 https://jmp2.uk/stvp-KRBC32000261J
 #EXTINF:-1 group-title="SAMSUNG TV PLUS",tvN 대탈출 전 시즌
@@ -7142,7 +7502,17 @@ https://jmp2.uk/stvp-FRBC2100002JA
 #EXTINF:-1 group-title="SAMSUNG TV PLUS",Vevo Latino
 https://jmp2.uk/stvp-ESBC2100002LV
 #EXTINF:-1 group-title="SAMSUNG TV PLUS",Vevo Pop
+https://jmp2.uk/stvp-DEBC2100001ZJ
+#EXTINF:-1 group-title="SAMSUNG TV PLUS",Vevo Pop
+https://jmp2.uk/stvp-ESBC2100001IU
+#EXTINF:-1 group-title="SAMSUNG TV PLUS",Vevo Pop
+https://jmp2.uk/stvp-FRBC2100001YY
+#EXTINF:-1 group-title="SAMSUNG TV PLUS",Vevo Pop
 https://jmp2.uk/stvp-ITBC2100001G9
+#EXTINF:-1 group-title="SAMSUNG TV PLUS",Vevo Retro
+https://jmp2.uk/stvp-ESBD230000289
+#EXTINF:-1 group-title="SAMSUNG TV PLUS",Vevo Rétro
+https://jmp2.uk/stvp-FRBD1900013CB
 #EXTINF:-1 group-title="SAMSUNG TV PLUS",Vevo Schlager Pop
 https://jmp2.uk/stvp-DEBC21000022L
 #EXTINF:-1 group-title="SAMSUNG TV PLUS",WeatherSpy
@@ -7449,22 +7819,6 @@ https://fasterwebtv.com/compilation.m3u8
 https://fasterwebtv.com/brunette.m3u8
 #EXTINF:0,XXX Blonde
 https://fasterwebtv.com/blonde.m3u8
-#EXTINF:-1 ,RedTraffic Hardcore
-http://live.redtraffic.xyz/hardcore.m3u8
-#EXTINF:-1 ,RedTraffic Interracial
-http://live.redtraffic.xyz/interracial.m3u8
-#EXTINF:-1 ,RedTraffic Latina
-http://live.redtraffic.xyz/latina.m3u8
-#EXTINF:-1 ,RedTraffic Pornstar
-http://live.redtraffic.xyz/pornstar.m3u8
-#EXTINF:-1 ,RedTraffic Teen
-http://live.redtraffic.xyz/teen.m3u8
-#EXTINF:-1 ,RedTraffic Threesome
-http://live.redtraffic.xyz/threesome.m3u8
-#EXTINF:-1 ,RedTraffic Big Ass
-http://live.redtraffic.xyz/bigass.m3u8
-#EXTINF:-1 ,RedTraffic Cuckold
-http://live.redtraffic.xyz/cuckold.m3u8
 #EXTINF:-1 group-title="KINO ZAL",Повернення Одіссея(2024)
 http://ashdi.vip/video21/1/new/the.return.2024.1080p__uakino.club_159585/hls/DK6Xi36KjuxVhA75AA==/index.m3u8
 #EXTINF:-1 group-title="KINO ZAL",Найкраща різдвяна вистава(2024)
@@ -7545,8 +7899,6 @@ https://river-4-423.rtbcdn.ru/hls-vod/qCqJiOyZHqPDpUi0OgXj6w/1798365418/2466/0x5
 https://river-4-479.rtbcdn.ru/hls-vod/kGcIl44RKqATgaLhjymrgQ/1798365418/3492/0x5000c500fae6a7b4/96a702ca4385418eabd4a102f0f23125.mp4.m3u8?i=1920x1080_1919&streams=v1a1
 #EXTINF:-1 group-title="KINO ZAL (VPN)" tvg-logo="https://pic.rtbcdn.ru/video/2026-09-21/b1/56/b1568a99fcc50db456ddaa11db335bf0.jpg", Психотерапевт по любви (2025)
 https://river-3-349.rtbcdn.ru/hls-vod/HyGMyCQeqvXzTTbQTM5Ehw/1798365424/2586/0x5000039ce83ab735/7585741a1cb94c2ba222df1adcceff94.mp4.m3u8?i=1920x960_2041&streams=v1a1
-#EXTINF:-1 group-title="KINO ZAL (VPN)" tvg-logo="https://pic.rtbcdn.ru/video/2026-09-16/ca/a7/caa7d07d907295f4ffbc34d2d295a260.jpg", Беспечный возраст (2025)
-https://river-4-455.rtbcdn.ru/hls-vod/NbrRHNrT7j6I2Q46qaKhTw/1798365434/3584/0x5000c500faed283e/47f024dd0df942919f77019fa71a5cb1.mp4.m3u8?i=1920x1080_3859&streams=v1a1
 #EXTINF:-1 group-title="KINO ZAL (VPN)" tvg-logo="https://pic.rtbcdn.ru/video/2026-10-09/d2/28/d2280c93bb1ef1871f57f706e0345506.jpg", Хитмен 2 (2025)
 https://river-3-3119.rtbcdn.ru/hls-vod/_vRdophHz4QuKhimHh93rQ/1798365450/3572/0x5000c500fa777f8b/69a31a5e73b646898ba33ea71f94b415.mp4.m3u8?i=1920x1080_1683&streams=v1a1
 #EXTINF:-1 group-title="KINO ZAL (VPN)" tvg-logo="https://pic.rtbcdn.ru/video/2026-10-09/5b/4b/5b4b4904f06bfcd3f0a7722b51adcc07.jpg", Вторая половинка (2025)
@@ -7741,6 +8093,8 @@ http://31.43.191.125:8080/restream/restream/1677
 http://31.43.191.125:8080/restream/restream/1675
 #EXTINF:-1 group-title="SPORT 🏆",HUB SPORTS 3
 http://31.43.191.125:8080/restream/restream/1679
+#EXTINF:-1 group-title="SPORT 🏆",HUB SPORTS 4
+http://31.43.191.125:8080/restream/restream/1680
 #EXTINF:-1  group-title="Vivacom (VPN)",Max Sport 1 HD
 http://213.91.179.28:8000/play/a0as
 #EXTINF:-1  group-title="Vivacom (VPN)",Max Sport 3 HD
