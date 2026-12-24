@@ -12,8 +12,8 @@ MANUAL = os.path.join(BASE, "manual.m3u")
 PLAYLIST = os.path.join(BASE, "playlist.m3u")
 STREAM_HEADERS = {"User-Agent": "VLC/3.0.18 LibVLC/3.0.18"}
 
-# Категорія (group-title) для каналів з бота: "Нові 22.12 тест", де 22.12 це дата додавання
-CATEGORY_TEMPLATE = "Нові {date} тест"
+# Категорія (group-title) для каналів з бота (без дати)
+CATEGORY_TEMPLATE = "Нові"
 
 
 def today():

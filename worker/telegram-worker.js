@@ -6,7 +6,7 @@ const REPO = "MASTER-SNOW/iptv";
 const BRANCH = "main";
 const MANUAL = "manual.m3u";
 const PLAYLIST = "playlist.m3u";
-const CATEGORY_TEMPLATE = "Нові {date} тест";
+const CATEGORY_TEMPLATE = "Нові";
 
 const HELP =
   "Надішли посилання на канал, можна з назвою:\n" +
