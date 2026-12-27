@@ -139,6 +139,55 @@ def prune_manual():
     print("Прострочених каналів прибрано з manual.m3u:", removed)
 
 
+# Ручний канал, що колись працював, а тепер мертвий підряд стільки днів, видаляється.
+# Канали, які з сервера GitHub ніколи не відкривались (IP/гео-прив'язка), не чіпаємо.
+MANUAL_DEAD_DAYS = 3
+MANUAL_KEEP_GROUPS = ("Авто-оновлення",)
+
+
+def prune_dead_manual(history, ok_by_url):
+    """Оновлює лічильники живості ручних каналів і прибирає ті, що давно мертві.
+    Повертає множину URL, видалених з manual.m3u."""
+    if not os.path.exists(MANUAL):
+        return set()
+    with open(MANUAL, encoding="utf-8") as f:
+        items = parse_m3u(f.read())
+    now_dt = datetime.now(timezone.utc)
+    now = now_dt.isoformat()
+    kept, dropped = [], set()
+    for info, url in items:
+        h = history.setdefault(url, {})
+        if url in ok_by_url:
+            if ok_by_url[url]:
+                h["last_ok"] = now
+                h.pop("dead_since", None)
+            else:
+                h.setdefault("dead_since", now)
+        remove = False
+        if (
+            h.get("last_ok")
+            and h.get("dead_since")
+            and not any(g in info for g in MANUAL_KEEP_GROUPS)
+        ):
+            try:
+                dead_days = (now_dt - datetime.fromisoformat(h["dead_since"])).total_seconds() / 86400
+                remove = dead_days >= MANUAL_DEAD_DAYS
+            except Exception:
+                pass
+        if remove:
+            dropped.add(url)
+            print("Мертвий ручний канал видалено:", info)
+        else:
+            kept.append((info, url))
+    if dropped:
+        with open(MANUAL, "w", encoding="utf-8") as f:
+            f.write("#EXTM3U\n")
+            for info, url in kept:
+                f.write(info + "\n" + url + "\n")
+    print("Мертвих ручних каналів видалено:", len(dropped))
+    return dropped
+
+
 def load_text(url):
     return requests.get(url, headers=HEADERS, timeout=30).text
 
@@ -494,6 +543,10 @@ def build():
             working.append(item)
 
     working = [item for item in working if not any(x.lower() in item[0].lower() for x in REMOVE)]
+
+    # ручні канали, що були живі, а тепер мертві кілька днів підряд, прибираємо
+    dropped_manual = prune_dead_manual(history, {item[1]: ok for item, ok in results})
+    working = [item for item in working if item[1] not in dropped_manual]
 
     # ручні канали не перевіряємо на заглушки
     manual_items = [i for i in working if i[2] == "manual.m3u"]
