@@ -214,5 +214,13 @@
   {
     "url": "https://iptv.org.ua/iptv/kino-plus.m3u",
     "name": "tavily/https://iptv.org.ua/iptv/kino-plus.m3u"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/zwrt/IPTV/Files/Adult.m3u",
+    "name": "zwrt/IPTV/Adult.m3u"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/skrebyshi/iptv/main/18%2B.m3u",
+    "name": "skrebyshi/iptv/18+.m3u"
   }
 ]
