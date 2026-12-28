@@ -63,6 +63,28 @@ def parse(text):
     return (name or "Канал"), url
 
 
+def parse_many(text):
+    """Кілька каналів в одному повідомленні.
+    Кожен рядок з посиланням = один канал: "Назва посилання".
+    Якщо в рядку лише посилання, назвою стає попередній рядок без посилання."""
+    result, pending = [], None
+    for line in text.splitlines():
+        line = line.strip()
+        if not line:
+            continue
+        m = re.search(r"https?://\S+", line)
+        if not m:
+            pending = re.sub(r"[,|\t]+", " ", line).strip(" -–—:") or None
+            continue
+        p = parse(line)
+        name, url = p
+        if name == "Канал" and pending:
+            name = pending
+        pending = None
+        result.append((name, url))
+    return result
+
+
 def alive(url):
     try:
         with requests.get(url, headers=STREAM_HEADERS, stream=True, timeout=(6, 10)) as r:
@@ -144,18 +166,20 @@ def handle(chat, text):
         else:
             say(chat, "Не знайшов таких каналів у manual.m3u")
     else:
-        parsed = parse(text)
-        if not parsed:
+        many = parse_many(text)[:30]
+        if not many:
             say(chat, "Не бачу посилання. Надішли його разом з назвою.\n\n" + HELP)
             return
-        name, url = parsed
-        added = append_to(MANUAL, name, url)
-        append_to(PLAYLIST, name, url)
-        state = "працює" if alive(url) else "з GitHub не відкрилось (можливо, закрите за регіоном)"
-        if added:
-            say(chat, f"Додано: {name}\nПеревірка: {state}")
-        else:
-            say(chat, f"Це посилання вже є в manual.m3u\nПеревірка: {state}")
+        from concurrent.futures import ThreadPoolExecutor
+        with ThreadPoolExecutor(10) as ex:
+            states = list(ex.map(lambda nu: alive(nu[1]), many))
+        lines = []
+        for (name, url), ok in zip(many, states):
+            added = append_to(MANUAL, name, url)
+            append_to(PLAYLIST, name, url)
+            mark = "працює" if ok else "з GitHub не відкрилось"
+            lines.append(f"{'Додано' if added else 'Вже було'}: {name} ({mark})")
+        say(chat, "\n".join(lines))
 
 
 def main():
