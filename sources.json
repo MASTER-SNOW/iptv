@@ -222,5 +222,9 @@
   {
     "url": "https://raw.githubusercontent.com/skrebyshi/iptv/main/18%2B.m3u",
     "name": "skrebyshi/iptv/18+.m3u"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/a-di-ez/IPTV/master/playlist.m3u8",
+    "name": "a-di-ez/IPTV/playlist.m3u8"
   }
 ]
