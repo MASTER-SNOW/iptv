@@ -16403,3 +16403,5 @@ https://uk-01.smotret-televizor.sbs/live/9g5EVFQmnpfy3V_Q.m3u8
 https://cdn.rostelekom-cdn.sbs/live/9g5EVFQmnpfy3V_Q.m3u8
 #EXTINF:-1 group-title="Нові" added="2026-12-28",Первый канал
 https://uk-01.smotret-televizor.sbs/live/CBHwzg8JPD21CkB6.m3u8
+#EXTINF:-1 tvg-id="auto-pervyj-kanal" group-title="Авто-оновлення",Первый канал
+https://s.viks.tv/540/index.m3u8?k=1798582319p61i751i48i02S37cf79a827db36a3600f4546587faf32
