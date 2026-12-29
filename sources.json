@@ -226,5 +226,17 @@
   {
     "url": "https://raw.githubusercontent.com/a-di-ez/IPTV/master/playlist.m3u8",
     "name": "a-di-ez/IPTV/playlist.m3u8"
+  },
+  {
+    "url": "https://dl.iptv.org.ua/tva1.m3u",
+    "name": "tavily/https://dl.iptv.org.ua/tva1.m3u"
+  },
+  {
+    "url": "https://iptv-org.github.io/iptv/countries/us.m3u",
+    "name": "tavily/https://iptv-org.github.io/iptv/countries/us.m3u"
+  },
+  {
+    "url": "https://iptv-org.github.io/iptv/index.m3u",
+    "name": "tavily/https://iptv-org.github.io/iptv/index.m3u"
   }
 ]
