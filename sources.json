@@ -238,5 +238,17 @@
   {
     "url": "https://iptv-org.github.io/iptv/index.m3u",
     "name": "tavily/https://iptv-org.github.io/iptv/index.m3u"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/freecasthub/public-iptv/main/sports.m3u",
+    "name": "freecasthub/public-iptv/sports.m3u"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/VNN2020/iptv-playlists/main/football-soccer.m3u",
+    "name": "VNN2020/iptv-playlists/football-soccer.m3u"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/ayaannm2007/FreeSports-IPTV/main/FreeSports.m3u",
+    "name": "ayaannm2007/FreeSports-IPTV/FreeSports.m3u"
   }
 ]

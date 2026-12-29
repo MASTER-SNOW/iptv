@@ -216,8 +216,21 @@ def is_adult(info):
     return bool(ADULT_RE.search(info))
 
 
+SPORT_RE = re.compile(
+    r"sport|спорт|футбол|football|soccer|матч|\bmatch\b|eurosport|setanta|bein|espn|dazn|"
+    r"\bufc\b|\bmma\b|boxing|бокс|хокей|хоккей|hockey|tennis|теніс|теннис|"
+    r"\bnba\b|\bnfl\b|\bnhl\b|\bkhl\b|formula|формула|golf|гольф|arena|арена",
+    re.IGNORECASE,
+)
+
+
+def is_sport(info):
+    """Спортивні канали беремо з будь-якої країни."""
+    return bool(SPORT_RE.search(info))
+
+
 def is_target_channel(info):
-    if is_adult(info):
+    if is_adult(info) or is_sport(info):
         return True
     allowed = {"UA", "UKR", "UKRAINE", "RU", "RUS", "RUSSIA", "BY", "BLR", "BEL", "BELARUS"}
     match = re.search(r'tvg-country="([^"]+)"', info, re.IGNORECASE)
