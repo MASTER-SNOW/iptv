@@ -17481,3 +17481,9 @@ https://uk-01.smotret-televizor.sbs/live/9g5EVFQmnpfy3V_Q.m3u8
 https://cdn.rostelekom-cdn.sbs/live/9g5EVFQmnpfy3V_Q.m3u8
 #EXTINF:-1 group-title="Нові" added="2026-12-28",Первый канал
 https://uk-01.smotret-televizor.sbs/live/CBHwzg8JPD21CkB6.m3u8
+#EXTINF:-1 group-title="Нові" added="2026-12-30",ТНТ
+https://uk-01.smotret-televizor.sbs/live/JXTZJBcwFk5nPgn1.m3u8
+#EXTINF:-1 group-title="Нові" added="2026-12-30",ТНТ резерв
+https://cdn.rostelekom-cdn.sbs/live/JXTZJBcwFk5nPgn1.m3u8
+#EXTINF:-1 group-title="Нові" added="2026-12-30",Канал
+https://uk-01.smotret-televizor.sbs/live/6NHvu4jEjKEUwVsZ.m3u8
