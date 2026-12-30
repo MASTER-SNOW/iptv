@@ -250,5 +250,29 @@
   {
     "url": "https://raw.githubusercontent.com/ayaannm2007/FreeSports-IPTV/main/FreeSports.m3u",
     "name": "ayaannm2007/FreeSports-IPTV/FreeSports.m3u"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Prikolist2021/iptv-playlist/main/ru_sorted.m3u",
+    "name": "Prikolist2021/iptv-playlist/ru_sorted.m3u"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/zzaarrrraaa/iptv-playlist/main/playlist.m3u",
+    "name": "zzaarrrraaa/iptv-playlist/playlist.m3u"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/mellefresh13-tech/russian-iptv/main/playlist.m3u",
+    "name": "mellefresh13-tech/russian-iptv/playlist.m3u"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/SargeRyz/iptv/main/playlist.m3u",
+    "name": "SargeRyz/iptv/playlist.m3u"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Boroveev/tv-playlist/main/ru.m3u8",
+    "name": "Boroveev/tv-playlist/ru.m3u8"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/yauhenimv-eng/Personal-IPTV/main/playlist.m3u",
+    "name": "yauhenimv-eng/Personal-IPTV/playlist.m3u"
   }
 ]
