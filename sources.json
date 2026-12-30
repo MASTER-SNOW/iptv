@@ -274,5 +274,13 @@
   {
     "url": "https://raw.githubusercontent.com/yauhenimv-eng/Personal-IPTV/main/playlist.m3u",
     "name": "yauhenimv-eng/Personal-IPTV/playlist.m3u"
+  },
+  {
+    "url": "https://www.free-codecs.com/app/iptv-finder/data/ready/country-ua.m3u",
+    "name": "tavily/https://www.free-codecs.com/app/iptv-finder/data/ready/country-ua.m3u"
+  },
+  {
+    "url": "https://www.free-codecs.com/tv/ua.m3u",
+    "name": "tavily/https://www.free-codecs.com/tv/ua.m3u"
   }
 ]
