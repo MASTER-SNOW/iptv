@@ -282,5 +282,9 @@
   {
     "url": "https://www.free-codecs.com/tv/ua.m3u",
     "name": "tavily/https://www.free-codecs.com/tv/ua.m3u"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Prova2026/iptv-playlist/main/6.m3u",
+    "name": "tavily/https://raw.githubusercontent.com/Prova2026/iptv-playlist/main/6.m3u"
   }
 ]
