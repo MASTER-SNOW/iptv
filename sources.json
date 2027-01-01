@@ -286,5 +286,9 @@
   {
     "url": "https://raw.githubusercontent.com/Prova2026/iptv-playlist/main/6.m3u",
     "name": "tavily/https://raw.githubusercontent.com/Prova2026/iptv-playlist/main/6.m3u"
+  },
+  {
+    "url": "https://iptv.org.ua/iptv/tva3.m3u",
+    "name": "tavily/https://iptv.org.ua/iptv/tva3.m3u"
   }
 ]
