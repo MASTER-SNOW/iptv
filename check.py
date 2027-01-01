@@ -216,28 +216,34 @@ def is_adult(info):
     return bool(ADULT_RE.search(info))
 
 
-SPORT_RE = re.compile(
-    r"sport|спорт|футбол|football|soccer|матч|\bmatch\b|eurosport|setanta|bein|espn|dazn|"
-    r"\bufc\b|\bmma\b|boxing|бокс|хокей|хоккей|hockey|tennis|теніс|теннис|"
-    r"\bnba\b|\bnfl\b|\bnhl\b|\bkhl\b|formula|формула|golf|гольф|arena|арена",
-    re.IGNORECASE,
+TARGET_EVIDENCE = [
+    re.compile(r"[А-Яа-яІіЇїЄєҐґЎў]"),                                   # кирилиця в назві/групі
+    re.compile(r'tvg-id="[^"]*\.(ua|ru|by)(@|")', re.IGNORECASE),         # id каналу .ua/.ru/.by
+    re.compile(r'group-title="[^"]*(Ukrain|Russia|Belarus)', re.IGNORECASE),
+    re.compile(r"\[(UA|RU|BY)\]|\((UA|RU|BY)\)", re.IGNORECASE),          # мітка країни в назві
+]
+
+# джерела, які самі є списками UA/RU/BY (за назвою чи адресою)
+COUNTRY_SOURCE_RE = re.compile(
+    r"(?<![a-z])(ua|ukr|ukraine|russia|belarus|ru|rus)(?![a-z])|/by\.m3u", re.IGNORECASE
 )
 
 
-def is_sport(info):
-    """Спортивні канали беремо з будь-якої країни."""
-    return bool(SPORT_RE.search(info))
+def country_source(source):
+    return bool(COUNTRY_SOURCE_RE.search(source.get("url", "") + " " + source.get("name", "")))
 
 
 def is_target_channel(info):
-    if is_adult(info) or is_sport(info):
+    """Пропускає лише українські, російські, білоруські канали та дорослі (з будь-якої країни).
+    Іноземні без ознак UA/RU/BY більше не беремо."""
+    if is_adult(info):
         return True
     allowed = {"UA", "UKR", "UKRAINE", "RU", "RUS", "RUSSIA", "BY", "BLR", "BEL", "BELARUS"}
     match = re.search(r'tvg-country="([^"]+)"', info, re.IGNORECASE)
     if match:
         countries = re.split(r"[,;|]", match.group(1))
         return any(c.strip().upper() in allowed for c in countries)
-    return True
+    return any(p.search(info) for p in TARGET_EVIDENCE)
 
 
 def has_target_country(text):
@@ -524,10 +530,18 @@ def build():
 
     candidates, seen_urls = [], set()
 
+    # канали, що вже є в плейлисті, лишаються (перевіряться на живість), навіть якщо іноземні
+    keep_urls = set()
+    if os.path.exists(OUTPUT):
+        with open(OUTPUT, encoding="utf-8") as f:
+            keep_urls = {u for _, u in parse_m3u(f.read())}
+    print("Уже в плейлисті (залишаються, якщо живі):", len(keep_urls))
+
     for source in sources:
         print("Читаю:", source["name"])
+        from_country_list = country_source(source)
         for info, url in load_source(source):
-            if not is_target_channel(info):
+            if not (from_country_list or url in keep_urls or is_target_channel(info)):
                 continue
             if url in seen_urls:
                 continue
