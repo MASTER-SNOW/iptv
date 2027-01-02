@@ -290,5 +290,13 @@
   {
     "url": "https://iptv.org.ua/iptv/tva3.m3u",
     "name": "tavily/https://iptv.org.ua/iptv/tva3.m3u"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/denxvofficial/IPTV/refs/heads/main/iptv.m3u",
+    "name": "tavily/https://raw.githubusercontent.com/denxvofficial/IPTV/refs/heads/main/iptv.m3u"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/denxvofficial/IPTV/refs/heads/main/iptv-top.m3u",
+    "name": "tavily/https://raw.githubusercontent.com/denxvofficial/IPTV/refs/heads/main/iptv-top.m3u"
   }
 ]
